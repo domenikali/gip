@@ -1,0 +1,63 @@
+\section{Mercato}
+\paragraph{Quadro Globale}
+ Nel terzo trimestre del 2025 SlashData stimava 48,4 milioni di sviluppatori nel mondo \cite{SlashData}. La tabella \ref{tab:stime-mercato-mondiale} inquadra il settore in cui lavorano. Le tre rilevazioni coprono attività in parte sovrapposte e includono acquisti estranei al nostro prodotto. Le previsioni di vendita partono dal numero di utenti gratuiti e dalla quota che passa al piano a pagamento. 
+ \begin{table}[htbp]
+\centering
+\begin{tabularx}{\textwidth}{@{} X r r @{}}
+\toprule
+\textbf{Ambito mondiale} & \textbf{Stima di partenza} & \textbf{Previsione} \\
+\midrule
+Mercato del software \cite{fortune}  & 830,8 (2025) & 2.212,2 (2034) \\
+Servizi di sviluppo software \cite{business} & 497,2 (2025) & 860,9 (2030) \\
+Intelligenza artificiale \cite{UN} & 189 (2023) & 4.800 (2033) \\
+\bottomrule
+\end{tabularx}
+\caption{Stime mondiali in miliardi di dollari USA, con l'anno di riferimento.}
+\label{tab:stime-mercato-mondiale}
+\end{table}
+
+ \paragraph{Mercato Italiano}
+Nel 2024 il campione WebSoft di Mediobanca, che comprende anche servizi web e piattaforme digitali, ha generato 43,4 miliardi di euro di fatturato aggregato \cite{mediobanca}. La figura~\ref{fig:ricavi-primi-cinque} mostra i primi cinque gruppi della classifica, che insieme hanno generato circa 9,7 miliardi di euro. Il confronto si concentra sui grandi operatori del campione WebSoft; per la dimensione dell'intera filiera italiana del software, nel 2025 il Politecnico di Milano conta oltre 27.000 imprese e un fatturato complessivo di 75,9 miliardi di euro. L'Osservatorio segnala inoltre la frammentazione del settore \cite{polimi}. Per questo partiamo dal singolo sviluppatore, che può provare il prodotto in autonomia anche all'interno di un team con un budget ridotto.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=0.9\textwidth,
+    height=8cm,
+    xmin=0,
+    xmax=3.5,
+    clip=false,
+    xlabel={Miliardi di euro},
+    symbolic y coords={
+        {Z Holding (Zucchetti)},
+        Almaviva,
+        Engineering,
+        Reply,
+        SeSa
+    },
+    ytick=data,
+    xtick={0,1,2,3},
+    nodes near coords,
+    nodes near coords align={horizontal},
+    every node near coord/.append style={font=\small},
+    bar width=12pt,
+    enlarge y limits={abs=0.7},
+    axis lines=left,
+    y dir=reverse,
+]
+\addplot[fill=blue!55, draw=blue!70] coordinates {
+    (1.218,{Z Holding (Zucchetti)})
+    (1.266,Almaviva)
+    (1.717,Engineering)
+    (2.296,Reply)
+    (3.215,SeSa)
+};
+\end{axis}
+\end{tikzpicture}
+\caption{Ricavi 2024 dei primi cinque gruppi della classifica italiana, in miliardi di euro. Elaborazione sui dati di Mediobanca}
+\label{fig:ricavi-primi-cinque}
+\end{figure}
+

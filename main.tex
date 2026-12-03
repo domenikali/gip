@@ -1,0 +1,56 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{setspace}
+\singlespacing
+
+\usepackage{graphicx} % Required for inserting images
+\usepackage{authblk}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage[style=numeric]{biblatex}
+\addbibresource{bib.bib}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[table]{xcolor}
+
+
+\title{Report GIP: \\ \textbf{The Software}}
+
+\author[1]{Gregorio Bussolari}
+\author[1]{Filippo Giulietti}
+\author[1]{Daniele Maccagnan}
+\author[1]{Leonardo Domenicali}
+\author[1]{Luca Spina}
+\author[1]{Luca Zanarini}
+
+\affil[1]{Università di Bologna}
+\begin{document}
+
+\maketitle
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=1\textwidth]{img/Gemini_Generated_Image_it4ridit4ridit4r.jpeg}
+    \label{fig:theSWTitle}
+\end{figure}
+
+\newpage
+\tableofcontents
+\newpage
+
+\include{chapters/summary}
+\include{chapters/intro}
+\include{chapters/mercato}
+\include{chapters/competitors}
+\include{chapters/prodotto}
+\include{chapters/operazioni}
+\include{chapters/risk}
+\include{chapters/finanze}
+
+
+\printbibliography
+
+\end{document}

@@ -1,0 +1,39 @@
+\section{Concorrenza e Posizionamento}
+
+Chi sviluppa con l’IA può già affidare una modifica a un agente, chiedere un diagramma del repository o modellare l’architettura in un ambiente dedicato. Il confronto dipende dal momento in cui lo strumento entra nel lavoro del team. La tabella \ref{tab:alternative} confronta anche le modalità di esecuzione. 
+\definecolor{Mycolor}{HTML}{C9F7FD}
+
+{
+\renewcommand{\arraystretch}{1.5}
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\textwidth}{@{} l X @{}}
+\toprule
+\textbf{Strumento} & \textbf{Ruolo nel lavoro dello sviluppatore} \\
+\midrule
+Cursor, Replit, GitHub Copilot  \cite{github}&
+L'utente descrive una modifica e l'agente interviene sul codice. La revisione parte dalle modifiche proposte. \\
+
+GitDiagram \cite{gitdiagram}&
+Da un repository GitHub ricava un diagramma interattivo per orientarsi nel progetto. \\
+
+Enterprise Architect\cite{sparx} &
+Offre modellazione UML e tracciabilità tra progetto e implementazione. \\
+
+Catio \cite{catio} &
+Mappa i sistemi esistenti e aiuta a tradurre scelte architetturali in specifiche per gli agenti. \\
+
+\rowcolor{Mycolor}
+\textbf{The Software} &
+Nell'alpha si naviga dal progetto al sorgente in locale. L'obiettivo successivo è rivedere sulla stessa mappa le modifiche proposte dall'agente scelto dall'utente. \\
+\bottomrule
+\end{tabularx}
+\caption{Alternative considerate e posizione prevista per il nostro prodotto.}
+\label{tab:alternative}
+\end{table}
+}
+
+
+\paragraph{Il Caso Catio} È il confronto più vicino sul piano della progettazione con agenti. Su AWS Marketplace il contratto Enterprise di un mese è quotato a 20.000 dollari USA, con una tariffa per gli eventuali consumi aggiuntivi. Il nostro listino individuale si rivolge a chi vuole esaminare un repository in locale e può decidere l’acquisto in autonomia.
+

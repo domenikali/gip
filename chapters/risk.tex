@@ -1,0 +1,24 @@
+\section{Gestione dei Rischi}
+Nel registro dei rischi stimiamo la probabilità di ciascun evento e il suo impatto su una scala da 1 a 10. Usiamo il prodotto tra la probabilità, espressa come frazione, e l’impatto per definire le priorità. Due rischi superano la soglia di 4,5 fissata dal gruppo [16].
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{} p{3cm} c c c X @{}}
+\toprule
+\textbf{Rischio} & \textbf{Prob.} & \textbf{Impatto} & \textbf{Indice} & \textbf{Come interveniamo} \\
+\midrule
+Abbandono dopo le prime prove
+& 65\% & 8,5 & 5,53
+& Apertura guidata di un progetto esistente. Nella beta misureremo il tempo per ottenere la prima mappa (obiettivo inferiore a tre minuti) e il ritorno degli utenti. \\
+
+Funzioni simili negli strumenti dei grandi fornitori di IA
+& 60\% & 8,5 & 5,10
+& Manteniamo l'analisi locale e diamo priorità alla scelta dell'agente e al confronto dell'architettura tra versioni. \\
+\bottomrule
+\end{tabularx}
+\caption{Rischi prioritari secondo le stime del gruppo.}
+\label{tab:rischi-prioritari}
+\end{table}
+
+A ogni sprint di due settimane rivediamo adozione, prestazioni sui progetti grandi e compatibilità degli agenti. Una volta al mese verifichiamo le offerte dei concorrenti, la disponibilità a pagare e i vincoli dei marketplace degli editor. Se un rischio supera la soglia, il team programma una risposta nello sprint successivo.

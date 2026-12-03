@@ -1,0 +1,112 @@
+\section{Piano Finanziario}
+\paragraph{Capitale iniziale}
+Ognuno dei sei fondatori versa 1.000 €. Prevediamo 3.000 € di capitale sociale e 3.000 € di finanziamento soci infruttifero, da rimborsare nel 2029. Dedichiamo 1.000 € all’apertura della società. I restanti 5.000 € alimentano la cassa iniziale per l’attività e gli imprevisti. Nel triennio utilizziamo i nostri computer e lavoriamo senza stipendio. In questo modo avviamo il progetto senza investitori esterni mantenendo il 100\% delle quote.
+
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\textwidth}{@{} X r r r @{}}
+\toprule
+\textbf{Ipotesi commerciali} & \textbf{2027} & \textbf{2028} & \textbf{2029} \\
+\midrule
+Utenti gratuiti a fine anno & 3.000 & 12.000 & 30.000 \\
+Tasso di conversione ipotizzato & 3\% & 4\% & 5\% \\
+Abbonati a fine anno & 90 & 480 & 1.500 \\
+Abbonati medi nell'anno & 45 & 285 & 990 \\
+\bottomrule
+\end{tabularx}
+\caption{Obiettivi del piano. Gli abbonati medi sono la media tra inizio e fine anno.}
+\label{tab:obiettivi-piano}
+\end{table}
+
+Applichiamo il canone ordinario di 10 € al mese, IVA inclusa, e la commissione ipotizzata del 10\% sui ricavi al netto dell’IVA. Con l’aliquota IVA di riferimento del 22\%, dodici mensilità generano 98,36 € di ricavi e 88,52 € di margine dopo le commissioni. Nel modello entrano solo questi abbonamenti. La promozione annuale da 50 € e le future licenze per team restano fuori dalle previsioni attuali in quanto prevediamo un tempo maggiore per integrare partner commerciali di alto livello.
+
+\paragraph{Conto Economico}
+Moltiplichiamo il ricavo annuo unitario per gli abbonati medi. Le commissioni variano con i ricavi, mentre sito, promozione, commercialista e strumenti seguono il budget previsto per ciascun anno.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{} X r r r @{}}
+\toprule
+\textbf{Conto economico (euro)} & \textbf{2027} & \textbf{2028} & \textbf{2029} \\
+\midrule
+Ricavi da abbonamenti, al netto dell'IVA & 4.426 & 28.033 & 97.377 \\
+Commissioni sui pagamenti & 443 & 2.803 & 9.738 \\
+Sito, server e servizi online & 600 & 1.000 & 2.000 \\
+Pubblicità e promozione & 2.000 & 4.000 & 8.000 \\
+Commercialista & 2.000 & 2.500 & 3.000 \\
+Programmi e strumenti di lavoro & 500 & 1.000 & 1.500 \\
+\midrule
+Totale spese operative & 5.543 & 11.303 & 24.238 \\
+Margine operativo lordo (EBITDA) & $-1.116$ & 16.730 & 73.139 \\
+Ammortamento delle spese di apertura & 200 & 200 & 200 \\
+Risultato operativo e ante imposte (EBIT = EBT) & $-1.316$ & 16.530 & 72.939 \\
+Imposte stimate di competenza & 0 & 4.296 & 20.305 \\
+Utile netto & $-1.316$ & 12.234 & 52.589 \\
+\bottomrule
+\end{tabularx}
+\caption{Scenario base. I calcoli usano valori non arrotondati; gli importi sono espressi in euro.}
+\label{tab:conto-economico}
+\end{table}
+
+Ammortizziamo le spese di apertura in cinque anni. Per l’IRES applichiamo il 24\% all’utile imponibile dopo il recupero delle perdite iniziali. Per stimare l’IRAP usiamo il risultato operativo positivo come base e applichiamo il 3,9\% \cite{invest}. Il prestito dei soci è infruttifero.
+
+\paragraph{Break-Even point}
+Nel 2027 i costi operativi fissi ammontano a 5.100 €. Calcoliamo il margine unitario annuo $m$ e dividiamo i costi fissi per tale margine. Arrotondiamo il numero di abbonati all’intero superiore.
+
+\[
+m = \frac{10}{1{,}22} \times 12 \times (1 - 0{,}10)
+  \simeq 88{,}52 \text{ euro},
+\qquad
+N_{2027} = \left\lceil \frac{5.100}{m} \right\rceil = 58.
+\]
+
+Servono quindi 58 abbonati medi per coprire i costi operativi prima degli ammortamenti. Il piano ne  prevede 45 e chiude l’anno con un EBITDA di circa -1.116 euro. Nel 2028 la soglia sale a 85 abbonati medi, contro i 285 previsti. È il primo esercizio con EBITDA e utile netto positivi. Il mese del pareggio dipenderà da quando arriveranno gli abbonamenti nel corso dell’anno. 
+
+\paragraph{Flussi di cassa}
+Nel modello le imposte si versano l’anno successivo alla maturazione. Il rimborso ai soci riduce la cassa nel 2029 e lascia invariato il risultato economico dell’esercizio.
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\textwidth}{@{} X r r r r @{}}
+\toprule
+\textbf{Movimenti (euro)} & \textbf{Avvio} & \textbf{2027} & \textbf{2028} & \textbf{2029} \\
+\midrule
+Cassa a inizio periodo & 0 & 5.000 & 3.884 & 20.614 \\
+Apporti dei soci / rimborso del prestito & 6.000 & 0 & 0 & $-3.000$ \\
+Spese di apertura & $-1.000$ & 0 & 0 & 0 \\
+Incassi meno spese operative & 0 & $-1.116$ & 16.730 & 73.139 \\
+Imposte versate & 0 & 0 & 0 & $-4.815$ \\
+\midrule
+Cassa a fine periodo & 5.000 & 3.884 & 20.350 & 86.457 \\
+\bottomrule
+\end{tabularx}
+\caption{Saldi di fine esercizio. A fine 2029 restano 20.350 € di imposte da versare.}
+\label{tab:movimenti-cassa}
+\end{table}
+
+\paragraph{Analisi di Sensitività}
+Abbiamo variato del 40\% il numero di abbonati in ciascun anno, mantenendo invariati il canone ordinario e i costi fissi. Con il 40\% di abbonati in meno, nel 2027 restano in cassa 3.290 €. Se  le conversioni si avvicinassero a questo scenario, rivedremmo il budget pubblicitario prima di aumentarlo nel secondo anno.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{} X r r r @{}}
+\toprule
+\textbf{Indicatore} & \textbf{$-40\%$} & \textbf{Base} & \textbf{$+40\%$} \\
+\midrule
+Abbonati medi nel 2029 & 594 & 990 & 1.386 \\
+Ricavi nel 2029 (euro) & 58.426 & 97.377 & 136.328 \\
+Utile netto nel 2029 (euro) & 28.756 & 54.031 & 79.306 \\
+Cassa a fine 2027 (euro) & 3.290 & 4.884 & 6.477 \\
+Primo anno con EBITDA positivo & 2028 & 2028 & 2027 \\
+Valore attuale netto al 3\% (euro) & 29.855 & 61.379 & 92.848 \\
+\bottomrule
+\end{tabularx}
+\caption{Effetto della variazione degli abbonati alle condizioni del piano ordinario.}
+\label{tab:sensibilita-abbonati}
+\end{table}
+
+
+Per il valore attuale netto (VAN) partiamo dalla spesa di apertura di 1.000 € e scontiamo al 3\% i flussi operativi dopo le imposte pagate. Includiamo nel 2030 il solo saldo fiscale del 2029 ed  escludiamo apporti e rimborsi ai soci. Non attribuiamo un valore residuo all’attività. Nello scenario base il VAN è di circa 61.400 €. La diffusione della promozione resta una variabile commerciale  importante. Un anno a 50 € lascia circa 36,89 € dopo IVA e commissioni, contro 88,52 € per dodici mensilità ordinarie. Durante il lancio registreremo quante persone scelgono ciascuna formula per aggiornare la previsione.
