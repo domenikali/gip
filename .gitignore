@@ -1,0 +1,11 @@
+*.aux
+*.log
+*.bcf
+*.fdb*
+*.out
+*.xml
+*.gz
+*.toc
+*.fls
+*.blg
+*.bbl
