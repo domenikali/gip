@@ -21,5 +21,7 @@ make clean ##Per linux
 | 3         | Genericita (mercato SW mondiale, merato AI, mercato itiliano tool per sviluppo) , codici ateco ed altri, 1B !1!1! | Macca  |
 | 4         | Mappa competitors, costo token/h lavoro                                                                            | Greg   |
 | 5         | Ampliare sezione prodotto con spiegazione accurata, scelte architetturali                                          | Fillo  |
+| 6         |                                                                                                                    | Luca S |
+| 7         | Aggiungere Azioni ed Immagini (approfondire rischi)                                                                | Luca Z |
 | 8         |                                                                                                                    | Luca S |
 | Appendice | Mappa empatia e pool                                                                                               | Leo    |
