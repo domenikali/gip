@@ -1,7 +1,5 @@
 # Progetto GIP
 
-
-
 ## Run
 
 Plugin "LaTeX Workshop" per vscode
@@ -14,18 +12,14 @@ make wclean ##Per windows
 make clean ##Per linux
 ```
 
-
 # ToDo
 
-
-| Chapter   | Modifiche                                                                 | Resp  |
-| --------- | ------------------------------------------------------------------------- | ----- |
-| 1         |                                                                           |       |
-| 2         |                                                                           |       |
-| 3         | Genericita, codici ateco ed altri                                        |       |
-| 4         | Mappa competitors, costo token/h lavoro                                   |       |
-| 5         | Ampliare sezione prodotto con spiegazione accurata, sclete architetturali | Fillo |
-| 6         |                                                                           |       |
-| 7         | Aggiungere Azioni ed Immagini (approfondire rischi)                       |       |
-| 8         |                                                                           |       |
-| Appendice | Mappa empatia e pool                                                      |       |
+| Chapter   | Modifiche                                                                                                          | Resp   |
+| --------- | ------------------------------------------------------------------------------------------------------------------ | ------ |
+| 1         |                                                                                                                    |        |
+| 2         |                                                                                                                    |        |
+| 3         | Genericita (mercato SW mondiale, merato AI, mercato itiliano tool per sviluppo) , codici ateco ed altri, 1B !1!1! | Macca  |
+| 4         | Mappa competitors, costo token/h lavoro                                                                            | Greg   |
+| 5         | Ampliare sezione prodotto con spiegazione accurata, scelte architetturali                                          | Fillo  |
+| 8         |                                                                                                                    | Luca S |
+| Appendice | Mappa empatia e pool                                                                                               | Leo    |

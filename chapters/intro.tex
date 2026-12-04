@@ -1,12 +1,22 @@
 \section{Introduzione}
-Uno sviluppatore può verificare che una funzione produca il risultato atteso e avere ancora
-difficoltà a spiegare dove inserirla o quali moduli dovrebbero usarla. Se questo accade a ogni
-iterazione, ricostruire il motivo delle scelte precedenti richiede sempre più tempo. Nel progetto
-chiamiamo debito cognitivo questa distanza tra il codice che un gruppo mantiene e la conoscenza
-che ne conserva.
-Nel sondaggio 2025 di Stack Overflow l’84\% dei rispondenti usa strumenti di IA nello sviluppo
-o prevede di usarli. Il 46\% dichiara di diffidare dell’accuratezza delle risposte \cite{stack}. Per capire in quali momenti emerge una difficoltà concreta, abbiamo condotto un nostro sondaggio nell’ottobre
-2026.
-\paragraph{Mappa dell'Emaptia}
-La mappa descrive un membro di un piccolo team che progetta e sviluppa per iterazioni. Tra le oltre 30 persone che hanno risposto, il 93\% considera l’IA un buon supporto alla progettazione e oltre il 70\% le chiede di spiegare codice di repository di grandi dimensioni. Il 60\% dice di non sentire proprio il codice scritto con l’IA \cite{Appendice}.
-Il bisogno che emerge è poter spiegare una modifica ai colleghi e ritrovarne il contesto allo sprint successivo. Abbiamo quindi dato priorità a una mappa da cui aprire il codice sorgente e a una lavagna su cui annotare le scelte del gruppo. Nella beta osserveremo se un nuovo utente riesce a individuare i file interessati da una modifica e a spiegarne il motivo. Il sondaggio orienta questa prova e descrive il solo gruppo intervistato.
+
+\paragraph{Descrizione problema}
+L'AI aiuta moltissimo a velocizzare lo sviluppo di progetti piccoli e medi ma il costo viene pagato durante la crescita qualche mese dopo l'inizo.
+Nel sondaggio 2025 di Stack Overflow l’84\% dei rispondenti usa strumenti di IA nello sviluppo o prevede di usarli. 
+Il 46\% dichiara di diffidare dell’accuratezza delle risposte \cite{stack}. 
+Il risultato è codice incomprensibile che nessuno sa spiegare ed un AI deve poi aggiustare.
+Questo problmea, anche definito come debito cognitivo, porta ad uno spreco di token e ore di lavoro peggiorando l'efficenza generale della produzione.
+Nel 2026 è stata stimata uno spreco di circa 1 Miliardo di Dollari all'anno.
+
+\paragraph{Mappa empatia}
+La mappa descrive un membro di un piccolo team che progetta e sviluppa per iterazioni. 
+Tra le oltre 30 persone che hanno risposto, il 93\% considera l’IA un buon supporto alla progettazione e oltre il 70\% le chiede di spiegare codice di repository di grandi dimensioni. 
+Il 60\% dice di non sentire proprio il codice scritto con l’IA §\ref{chap:Appendice}.
+Il bisogno che emerge è poter spiegare una modifica ai colleghi e ritrovarne il contesto nelle settimane successive. 
+
+\paragraph{La nostra Soluzione}
+\emph{The Software} è un software locale che offre una mappa grafica dalla quale si possono vedere le scelte architetturali della reporistory, oltre che altre features volte al milgioramento dello sviluppo agentico.
+Nel prototipo osserveremo se un nuovo utente riesce a individuare i file interessati da una modifica e a spiegarne il motivo. 
+Il sondaggio orienta questa prova e descrive il solo gruppo intervistato.\\
+La nostra soluzione è prensata principalemtne per sviluppatori, ma anche studnti in fase di apprendimento.
+Forniamo una vista ad alto livello per i project manager, con una visione d'insieme che mostra la direzione del prodotto e il suo stato di avanzamento.
