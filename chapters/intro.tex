@@ -1,12 +1,12 @@
 \section{Introduzione}
 
 \paragraph{Descrizione problema}
-L'AI aiuta moltissimo a velocizzare lo sviluppo di progetti piccoli e medi ma il costo viene pagato durante la crescita qualche mese dopo l'inizo.
-Nel sondaggio 2025 di Stack Overflow l’84\% dei rispondenti usa strumenti di IA nello sviluppo o prevede di usarli. 
-Il 46\% dichiara di diffidare dell’accuratezza delle risposte \cite{stack}. 
-Il risultato è codice incomprensibile che nessuno sa spiegare ed un AI deve poi aggiustare.
-Questo problmea, anche definito come debito cognitivo, porta ad uno spreco di token e ore di lavoro peggiorando l'efficenza generale della produzione.
-Nel 2026 è stata stimata uno spreco di circa 1 Miliardo di Dollari all'anno.
+L'IA aiuta moltissimo a velocizzare lo sviluppo di progetti piccoli e medi, ma il costo viene pagato durante la crescita qualche mese dopo l'inizio.
+Nel sondaggio 2025 di Stack Overflow l'84\% dei rispondenti usa strumenti di IA nello sviluppo o prevede di usarli.
+Il 46\% dichiara di diffidare dell'accuratezza delle risposte \cite{stack}. 
+Il risultato è codice spesso ridondante o difficile da spiegare, che un'altra IA deve poi correggere: l'analisi di GitClear su 211 milioni di righe di codice mostra come il codice duplicato sia cresciuto dall'8,3\% al 12,3\%, mentre le attività di refactoring (ovvero riorganizzare il codice interno per migliorarne la "pulizia") sono scese dal 25\% a meno del 10\% \cite{gitclear_m}.
+Questo problema porta a uno spreco di token e di ore di lavoro, peggiorando l'efficienza generale della produzione. 
+Gli studi condotti da METR su repository mature confermano la fragilità: dopo aver misurato un rallentamento medio del 19\% a inizio 2025, l'aggiornamento di inizio 2026 rileva un guadagno in velocità ancora modesto e incerto (stimato al 4\% tra i nuovi partecipanti, con un intervallo che oscilla tra un risparmio del 15\% e un rallentamento del 9\%) \cite{metr_m}.
 
 \paragraph{Mappa empatia}
 La mappa descrive un membro di un piccolo team che progetta e sviluppa per iterazioni. 
@@ -15,8 +15,8 @@ Il 60\% dice di non sentire proprio il codice scritto con l’IA §\ref{chap:App
 Il bisogno che emerge è poter spiegare una modifica ai colleghi e ritrovarne il contesto nelle settimane successive. 
 
 \paragraph{La nostra Soluzione}
-\emph{The Software} è un software locale che offre una mappa grafica dalla quale si possono vedere le scelte architetturali della reporistory, oltre che altre features volte al milgioramento dello sviluppo agentico.
+\emph{The Software} è un software locale che offre una mappa grafica dalla quale si possono vedere le scelte architetturali della repository, oltre che altre features volte al milgioramento dello sviluppo agentico.
 Nel prototipo osserveremo se un nuovo utente riesce a individuare i file interessati da una modifica e a spiegarne il motivo. 
 Il sondaggio orienta questa prova e descrive il solo gruppo intervistato.\\
-La nostra soluzione è prensata principalemtne per sviluppatori, ma anche studnti in fase di apprendimento.
+La nostra soluzione è pensata principalemtne per sviluppatori, ma anche studenti in fase di apprendimento.
 Forniamo una vista ad alto livello per i project manager, con una visione d'insieme che mostra la direzione del prodotto e il suo stato di avanzamento.
