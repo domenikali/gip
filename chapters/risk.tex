@@ -1,35 +1,115 @@
 \section{Gestione dei Rischi}
-Nel registro dei rischi stimiamo la probabilità di ciascun evento e il suo impatto su una scala da 1 a 10. Usiamo il prodotto tra la probabilità, espressa come frazione, e l’impatto per definire le priorità. Due rischi superano la soglia di 4,5 fissata dal gruppo [16].
 
-\begin{table}[htbp]
+\paragraph{Criteri di valutazione}
+Ogni rischio è valutato secondo quattro dimensioni:
+\begin{itemize}
+  \item \textbf{Probabilità}, espressa in percentuale;
+  \item \textbf{Tempo e frequenza} di manifestazione;
+  \item \textbf{Impatto} sul progetto, su scala da 1 (trascurabile) a 10 (critico), che considera tempi, costi, qualità e continuità della startup;
+  \item \textbf{Attività coinvolte}.
+\end{itemize}
+L'indice di priorità è il prodotto tra la probabilità, espressa come frazione, e l'impatto, quindi varia da 0 a 10. Il gruppo considera prioritari i rischi con indice superiore a 4,5.
+
+\paragraph{Registro dei rischi}
+Il registro raccoglie otto rischi, ordinati per indice. Tre superano la soglia di 4,5 e sono trattati nella tabella seguente.
+\begin{table}[H]
 \centering
 \small
-\begin{tabularx}{\textwidth}{@{} p{3cm} c c c X @{}}
+\begin{tabularx}{\textwidth}{@{} l p{2.7cm} c c c p{1.9cm} X @{}}
 \toprule
-\textbf{Rischio} & \textbf{Prob.} & \textbf{Impatto} & \textbf{Indice} & \textbf{Come interveniamo} \\
+ & \textbf{Rischio} & \textbf{Prob.} & \textbf{Impatto} & \textbf{Indice} & \textbf{Strategia} & \textbf{Come interveniamo} \\
 \midrule
-Abbandono dopo le prime prove
-& 65\% & 8,5 & 5,53
+R1 & Disinteresse e abbandono
+& 65\% & 8,5 & 5,53 & Mitigare
 & Apertura guidata di un progetto esistente. Nella beta misureremo il tempo per ottenere la prima mappa (obiettivo inferiore a tre minuti) e il ritorno degli utenti. \\
-
-Funzioni simili negli strumenti dei grandi fornitori di IA
-& 60\% & 8,5 & 5,10
-& Manteniamo l'analisi locale e diamo priorità alla scelta dell'agente e al confronto dell'architettura tra versioni. \\
+\addlinespace
+R2 & Integrazione nativa da Big Tech
+& 60\% & 8,5 & 5,10 & Evitare e mitigare
+& Evitiamo la competizione sulla generazione di codice e puntiamo su esecuzione 100\% locale, indipendenza dal modello tramite BYO Agent e governance architetturale nel tempo. \\
+\addlinespace
+R3 & Rilevamento del drift poco affidabile
+& 60\% & 8,0 & 4,80 & Mitigare
+& Partiamo da regole esplicite verificate su progetti di riferimento. Se nella beta la precisione resta insufficiente, attiviamo il controllo manuale delle modifiche. \\
 \bottomrule
 \end{tabularx}
-\caption{Rischi prioritari secondo le stime del gruppo.}
+\caption{Rischi prioritari (indice superiore alla soglia di 4,5).}
 \label{tab:rischi-prioritari}
 \end{table}
 
-A ogni sprint di due settimane rivediamo adozione, prestazioni sui progetti grandi e compatibilità degli agenti. Una volta al mese verifichiamo le offerte dei concorrenti, la disponibilità a pagare e i vincoli dei marketplace degli editor. Se un rischio supera la soglia, il team programma una risposta nello sprint successivo.
-
 \paragraph{Altri rischi}
-Il seguente grafico \ref{fig:risk} mostra i rischi identificati e la loro relativa priorità. La maggior parte dei rischi ha un impatto basso o medio. Il rischio di abbandono dopo le prime prove è il più critico, seguito dalla concorrenza dei grandi fornitori di IA.
+I rischi R4-R8 hanno indice inferiore alla soglia di 4,5. Sono riportati nella tabella seguente e vengono monitorati nelle revisioni di sprint, senza richiedere un intervento immediato.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{} l p{3cm} c c c p{2cm} X @{}}
+\toprule
+\textbf{ID} & \textbf{Rischio} & \textbf{Prob.} & \textbf{Impatto} & \textbf{Indice} & \textbf{Strategia} & \textbf{Come interveniamo} \\
+\midrule
+R4 & Monetizzazione e conversione a pagamento
+& 45\% & 7,5 & 3,38 & Mitigare
+& Il software locale può essere percepito come utility da pagare poco: testiamo la disponibilità a pagare con la prevendita dell'abbonamento annuale. Nello scenario con il 40\% di abbonati in meno il pareggio slitta al terzo anno: in quel caso riduciamo la pubblicità. \\
+\addlinespace
+R5 & Ritardo sulle milestone M6--M10
+& 40\% & 7,5 & 3,00 & Mitigare
+& Margine nel piano verso la release di gennaio 2027. Se una milestone slitta, rinviamo le funzioni non essenziali (metodo MoSCoW). \\
+\addlinespace
+R6 & Modifica dei requisiti in corso d'opera
+& 50\% & 5,0 & 2,50 & Evitare
+& Congeliamo lo scopo di ogni milestone: le nuove richieste entrano nel backlog della milestone successiva. \\
+\addlinespace
+R7 & Dipendenza da un unico sviluppatore
+& 30\% & 7,0 & 2,10 & Mitigare
+& Documentazione del codice e revisione incrociata, così che ogni modulo sia conosciuto da almeno due membri del gruppo. \\
+\addlinespace
+R8 & Costi e dipendenza dai fornitori di IA
+& 35\% & 6,0 & 2,10 & Trasferire
+& Con BYO Agent il costo dei token resta a carico dell'utente. Manteniamo il supporto a modelli locali come alternativa. \\
+\bottomrule
+\end{tabularx}
+\caption{Altri rischi (indice inferiore alla soglia di 4,5).}
+\label{tab:altri-rischi}
+\end{table}
+
+\paragraph{Diagramma dei rischi}
+Il grafico Figura~\ref{fig:risk} mostra i rischi identificati e la loro relativa priorità. La maggior parte dei rischi ha un impatto basso o medio. Il rischio di abbandono dopo le prime prove è il più critico, seguito dalla concorrenza dei grandi fornitori di IA.
 
 
-\begin{figure}[ht]
-    \centering
-    \includegraphics[width=0.8\textwidth]{img/diagramma_rischi.png}
-    \caption{Rischi identificati e priorità.}
-    \label{fig:risk}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=8cm, y=6.5cm, font=\small]
+  % Sfondo sotto soglia (giallo)
+  \fill[yellow!20] (0,0) rectangle (1,1);
+  % Zona sopra soglia (rosso): Pf · Cf > 0,45, cioè indice > 4,5
+  \fill[red!12] plot[domain=0.45:1,samples=80] (\x,{0.45/\x}) -- (1,1) -- (0.45,1) -- cycle;
+  \draw[orange!80!black, dashed, thick] plot[domain=0.45:1,samples=80] (\x,{0.45/\x});
+  % Assi e tacche
+  \draw[->] (0,0) -- (1.02,0) node[below right] {Cf (impatto / 10)};
+  \draw[->] (0,0) -- (0,1.02) node[above left] {Pf (probabilità)};
+  \foreach \v in {0.2,0.4,0.6,0.8,1.0} {
+    \draw (\v,0) -- (\v,-0.015) node[below, font=\scriptsize] {\v};
+    \draw (0,\v) -- (-0.015,\v) node[left, font=\scriptsize] {\v};
+  }
+  % Etichetta della zona alta
+  \node[red!70!black, font=\small\bfseries] at (0.78,0.90) {Rischio $\ge4.5$};
+  % Rischi: rosso sopra soglia, arancio sotto
+  \foreach \id/\cf/\pf/\pos in {
+    R1/0.85/0.65/above, R2/0.85/0.60/right, R3/0.80/0.60/above,
+    R4/0.75/0.45/above, R5/0.75/0.40/below, R6/0.50/0.50/above,
+    R7/0.70/0.30/below, R8/0.60/0.35/below}{
+    \pgfmathparse{\cf*\pf > 0.45 ? 1 : 0}
+    \ifnum\pgfmathresult=1
+      \fill[red!75!black] (\cf,\pf) circle (2.5pt);
+    \else
+      \fill[orange!85!black] (\cf,\pf) circle (2.5pt);
+    \fi
+    \node[\pos, font=\scriptsize\bfseries] at (\cf,\pf) {\id};
+  }
+\end{tikzpicture}
+\caption{Matrice dei rischi.}
+\label{fig:risk}
 \end{figure}
+
+\paragraph{Monitoraggio}
+Il registro viene aggiornato con cadenza diversa a seconda della natura del rischio. I rischi tecnici e di adozione si rivedono a ogni sprint, mentre quelli commerciali e competitivi si verificano una volta al mese. Ogni rischio ha un responsabile: il project manager coordina il registro nel suo complesso, lo sviluppatore presidia i rischi tecnici e il tester quelli legati alla beta. Quando un indice supera la soglia di 4,5 o si verifica il trigger indicato in tabella, l'azione viene inserita nello sprint successivo. Un rischio si considera chiuso solo quando una misura, un test o una decisione registrata ne documenta la risoluzione.
+
