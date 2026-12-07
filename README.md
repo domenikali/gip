@@ -25,3 +25,7 @@ make clean ##Per linux
 | 7         | Aggiungere Azioni ed Immagini (approfondire rischi)                                                                | Luca Z |
 | 8         |                                                                                                                    | Luca S |
 | Appendice | Mappa empatia e pool                                                                                               | Leo    |
+
+
+# Domande x la prof
+* Le forze di porter e l'analisi SWOT possono essere esplicitamente scritte nel testo o è preferibile lasciarle come testo libero (cioè senza titolo "forze di porter")
