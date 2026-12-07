@@ -26,6 +26,10 @@ make clean ##Per linux
 | 8         |                                                                                                                    | Luca S |
 | Appendice | Mappa empatia e pool                                                                                               | Leo    |
 
+* Riformattare il documento;
+* Verificare coerenza tra i capitoli;
+* Aggiungere tabella calcolo VAN e discounting;
+* 
 
 # Domande x la prof
 * Le forze di porter e l'analisi SWOT possono essere esplicitamente scritte nel testo o è preferibile lasciarle come testo libero (cioè senza titolo "forze di porter")
