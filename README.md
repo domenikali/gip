@@ -29,7 +29,7 @@ make clean ##Per linux
 * Riformattare il documento;
 * Verificare coerenza tra i capitoli;
 * Aggiungere tabella calcolo VAN e discounting;
-* 
+* Grafico stonks
 
 # Domande x la prof
 * Le forze di porter e l'analisi SWOT possono essere esplicitamente scritte nel testo o è preferibile lasciarle come testo libero (cioè senza titolo "forze di porter")
