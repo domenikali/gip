@@ -1,0 +1,391 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global}
+    \entry{mediobanca}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=e11e5bcd758b6d1a15ce38eb8dcc15f1}{%
+           family={{Area Studi Mediobanca}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e11e5bcd758b6d1a15ce38eb8dcc15f1}
+      \strng{fullhash}{e11e5bcd758b6d1a15ce38eb8dcc15f1}
+      \strng{bibnamehash}{e11e5bcd758b6d1a15ce38eb8dcc15f1}
+      \strng{authorbibnamehash}{e11e5bcd758b6d1a15ce38eb8dcc15f1}
+      \strng{authornamehash}{e11e5bcd758b6d1a15ce38eb8dcc15f1}
+      \strng{authorfullhash}{e11e5bcd758b6d1a15ce38eb8dcc15f1}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{12}
+      \field{note}{11 dicembre 2025. Campione italiano e classifica dei primi cinque gruppi}
+      \field{title}{Report WebSoft, edizione 2025}
+      \field{year}{2025}
+    \endentry
+    \entry{catio}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=4f8fa5ff90a5594f244f02d04c1f9331}{%
+           family={{Catio}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{4f8fa5ff90a5594f244f02d04c1f9331}
+      \strng{fullhash}{4f8fa5ff90a5594f244f02d04c1f9331}
+      \strng{bibnamehash}{4f8fa5ff90a5594f244f02d04c1f9331}
+      \strng{authorbibnamehash}{4f8fa5ff90a5594f244f02d04c1f9331}
+      \strng{authornamehash}{4f8fa5ff90a5594f244f02d04c1f9331}
+      \strng{authorfullhash}{4f8fa5ff90a5594f244f02d04c1f9331}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Architecture IDE for Modern Software Systems}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://aws.amazon.com/marketplace/pp/prodview-5u5c2ozkouvbi
+      \endverb
+      \verb{url}
+      \verb https://aws.amazon.com/marketplace/pp/prodview-5u5c2ozkouvbi
+      \endverb
+    \endentry
+    \entry{codescene}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=5ac5a9d14f6d7efb20e8069816f69424}{%
+           family={{CodeScene}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5ac5a9d14f6d7efb20e8069816f69424}
+      \strng{fullhash}{5ac5a9d14f6d7efb20e8069816f69424}
+      \strng{bibnamehash}{5ac5a9d14f6d7efb20e8069816f69424}
+      \strng{authorbibnamehash}{5ac5a9d14f6d7efb20e8069816f69424}
+      \strng{authornamehash}{5ac5a9d14f6d7efb20e8069816f69424}
+      \strng{authorfullhash}{5ac5a9d14f6d7efb20e8069816f69424}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://codescene.com/pricing}}
+      \field{note}{Consultato nel 2026}
+      \field{title}{CodeScene: Behavioral Code Analysis and Code Health}
+      \field{year}{2026}
+    \endentry
+    \entry{fortune}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=8174ec49dcf1c02630e8866fb4dc19b2}{%
+           family={{Fortune Business Insights}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{fullhash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{bibnamehash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{authorbibnamehash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{authornamehash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{authorfullhash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Stima 2025 e previsione 2034}
+      \field{title}{Software Market Size, Share, Trend, Forecast, 2026--2034}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.fortunebusinessinsights.com/software-market-111481
+      \endverb
+      \verb{url}
+      \verb https://www.fortunebusinessinsights.com/software-market-111481
+      \endverb
+    \endentry
+    \entry{gitdiagram}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=3663aeb60bad5d10cfbdef3f51ae8339}{%
+           family={{GitDiagram}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{3663aeb60bad5d10cfbdef3f51ae8339}
+      \strng{fullhash}{3663aeb60bad5d10cfbdef3f51ae8339}
+      \strng{bibnamehash}{3663aeb60bad5d10cfbdef3f51ae8339}
+      \strng{authorbibnamehash}{3663aeb60bad5d10cfbdef3f51ae8339}
+      \strng{authornamehash}{3663aeb60bad5d10cfbdef3f51ae8339}
+      \strng{authorfullhash}{3663aeb60bad5d10cfbdef3f51ae8339}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Repository ufficiale e descrizione delle funzionalità}
+      \field{title}{GitDiagram}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/ahmedkhaleel2004/gitdiagram
+      \endverb
+      \verb{url}
+      \verb https://github.com/ahmedkhaleel2004/gitdiagram
+      \endverb
+    \endentry
+    \entry{github}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=d3b7c913cd04ebfec0e9ec32cb6fd58c}{%
+           family={{GitHub}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{fullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{bibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorbibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authornamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorfullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{GitHub Copilot: Plans and Pricing}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/features/copilot/plans
+      \endverb
+      \verb{url}
+      \verb https://github.com/features/copilot/plans
+      \endverb
+    \endentry
+    \entry{invest}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=c41b39f07518599dff0453b9399c3106}{%
+           family={{Invest in Italy}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{c41b39f07518599dff0453b9399c3106}
+      \strng{fullhash}{c41b39f07518599dff0453b9399c3106}
+      \strng{bibnamehash}{c41b39f07518599dff0453b9399c3106}
+      \strng{authorbibnamehash}{c41b39f07518599dff0453b9399c3106}
+      \strng{authornamehash}{c41b39f07518599dff0453b9399c3106}
+      \strng{authorfullhash}{c41b39f07518599dff0453b9399c3106}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Sistema fiscale italiano: aliquote ordinarie IVA, IRES e IRAP e riporto delle perdite iniziali}
+      \field{title}{Taxation}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.investinitaly.gov.it/en/doing-business/taxation
+      \endverb
+      \verb{url}
+      \verb https://www.investinitaly.gov.it/en/doing-business/taxation
+      \endverb
+    \endentry
+    \entry{polimi}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=066160bb9939cf866254e0f92d3b095b}{%
+           family={{Osservatorio Tech Company, Politecnico di Milano}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{066160bb9939cf866254e0f92d3b095b}
+      \strng{fullhash}{066160bb9939cf866254e0f92d3b095b}
+      \strng{bibnamehash}{066160bb9939cf866254e0f92d3b095b}
+      \strng{authorbibnamehash}{066160bb9939cf866254e0f92d3b095b}
+      \strng{authornamehash}{066160bb9939cf866254e0f92d3b095b}
+      \strng{authorfullhash}{066160bb9939cf866254e0f92d3b095b}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{note}{Comunicato del 19 novembre 2026. Dati 2025 sulla filiera del software}
+      \field{title}{Tech Company, il fatturato generato dalle aziende attive sul territorio italiano supera i 100 miliardi di euro}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.osservatori.net/comunicato/tech-company/tech-company-italia/
+      \endverb
+      \verb{url}
+      \verb https://www.osservatori.net/comunicato/tech-company/tech-company-italia/
+      \endverb
+    \endentry
+    \entry{SlashData}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=88547751248189200db5e5c0fc232e17}{%
+           family={{SlashData}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{88547751248189200db5e5c0fc232e17}
+      \strng{fullhash}{88547751248189200db5e5c0fc232e17}
+      \strng{bibnamehash}{88547751248189200db5e5c0fc232e17}
+      \strng{authorbibnamehash}{88547751248189200db5e5c0fc232e17}
+      \strng{authornamehash}{88547751248189200db5e5c0fc232e17}
+      \strng{authorfullhash}{88547751248189200db5e5c0fc232e17}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Terzo trimestre 2025. Stima e metodologia delle rilevazioni Developer Nation}
+      \field{title}{Global Developer Population}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.slashdata.co/research/topic/developer-population
+      \endverb
+      \verb{url}
+      \verb https://www.slashdata.co/research/topic/developer-population
+      \endverb
+    \endentry
+    \entry{sparx}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=ecae6f2a146b2be5b2eb6481437570fa}{%
+           family={{Sparx Systems}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{ecae6f2a146b2be5b2eb6481437570fa}
+      \strng{fullhash}{ecae6f2a146b2be5b2eb6481437570fa}
+      \strng{bibnamehash}{ecae6f2a146b2be5b2eb6481437570fa}
+      \strng{authorbibnamehash}{ecae6f2a146b2be5b2eb6481437570fa}
+      \strng{authornamehash}{ecae6f2a146b2be5b2eb6481437570fa}
+      \strng{authorfullhash}{ecae6f2a146b2be5b2eb6481437570fa}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Scheda ufficiale del prodotto}
+      \field{title}{Enterprise Architect}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://sparxsystems.com/products/ea/
+      \endverb
+      \verb{url}
+      \verb https://sparxsystems.com/products/ea/
+      \endverb
+    \endentry
+    \entry{stack}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=84d7dc19766c446f5e4084e8fce87f82}{%
+           family={{Stack Overflow}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{84d7dc19766c446f5e4084e8fce87f82}
+      \strng{fullhash}{84d7dc19766c446f5e4084e8fce87f82}
+      \strng{bibnamehash}{84d7dc19766c446f5e4084e8fce87f82}
+      \strng{authorbibnamehash}{84d7dc19766c446f5e4084e8fce87f82}
+      \strng{authornamehash}{84d7dc19766c446f5e4084e8fce87f82}
+      \strng{authorfullhash}{84d7dc19766c446f5e4084e8fce87f82}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Sezioni su adozione e fiducia nell'intelligenza artificiale}
+      \field{title}{2025 Developer Survey}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://survey.stackoverflow.co/2025/
+      \endverb
+      \verb{url}
+      \verb https://survey.stackoverflow.co/2025/
+      \endverb
+    \endentry
+    \entry{business}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=d177c25a1fef0c5987de3ccb7977e52e}{%
+           family={{The Business Research Company}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{d177c25a1fef0c5987de3ccb7977e52e}
+      \strng{fullhash}{d177c25a1fef0c5987de3ccb7977e52e}
+      \strng{bibnamehash}{d177c25a1fef0c5987de3ccb7977e52e}
+      \strng{authorbibnamehash}{d177c25a1fef0c5987de3ccb7977e52e}
+      \strng{authornamehash}{d177c25a1fef0c5987de3ccb7977e52e}
+      \strng{authorfullhash}{d177c25a1fef0c5987de3ccb7977e52e}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Servizi di sviluppo e manutenzione; previsione al 2030}
+      \field{title}{Software Development Services Market Report 2026}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.researchandmarkets.com/reports/6215411/software-development-services-market-report
+      \endverb
+      \verb{url}
+      \verb https://www.researchandmarkets.com/reports/6215411/software-development-services-market-report
+      \endverb
+    \endentry
+    \entry{UN}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=b1058d3e131e74b70b23707b923df1ea}{%
+           family={{United Nations Conference on Trade and Development}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{b1058d3e131e74b70b23707b923df1ea}
+      \strng{fullhash}{b1058d3e131e74b70b23707b923df1ea}
+      \strng{bibnamehash}{b1058d3e131e74b70b23707b923df1ea}
+      \strng{authorbibnamehash}{b1058d3e131e74b70b23707b923df1ea}
+      \strng{authornamehash}{b1058d3e131e74b70b23707b923df1ea}
+      \strng{authorfullhash}{b1058d3e131e74b70b23707b923df1ea}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Sintesi e figura 1}
+      \field{title}{Technology and Innovation Report 2025: Inclusive Artificial Intelligence for Development}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://unctad.org/publication/technology-and-innovation-report-2025
+      \endverb
+      \verb{url}
+      \verb https://unctad.org/publication/technology-and-innovation-report-2025
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
