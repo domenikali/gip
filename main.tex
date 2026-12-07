@@ -1,25 +1,65 @@
 \documentclass[12pt]{article}
 
 \usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage[italian]{babel}
 \usepackage{newtxtext}
 \usepackage{newtxmath}
+\usepackage{microtype}
 \usepackage{setspace}
 \singlespacing
 
 \usepackage[table]{xcolor}
 \usepackage{graphicx} % Required for inserting images
 \usepackage{authblk}
-\usepackage{hyperref}
+\usepackage{array}
 \usepackage{tabularx}
 \usepackage{booktabs}
+\usepackage{caption}
 \usepackage{tikz}
 \usepackage{float}
+\usepackage[section]{placeins} % i float non superano la sezione in cui sono dichiarati
+\usepackage{csquotes}
 \usepackage[style=numeric]{biblatex}
 \addbibresource{bib.bib}
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
 \usetikzlibrary{positioning}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!50!black,
+    citecolor=blue!50!black,
+    urlcolor=blue!50!black
+}
 
+% Colonne di tabella allineate a sinistra (evitano gli spazi larghi del testo giustificato)
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+% Didascalie più compatte e coerenti
+\captionsetup{font=small, labelfont=bf, skip=6pt}
+\captionsetup[table]{position=bottom}
+
+% Parametri dei float: meno pagine con un solo float, meno spazio vuoto
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+
+% Spaziatura delle tabelle
+\setlength{\tabcolsep}{5pt}
+
+% Evita righe isolate a inizio o fine pagina
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+
+% URL della bibliografia spezzabili in più punti
+\setcounter{biburllcpenalty}{7000}
+\setcounter{biburlucpenalty}{8000}
 
 \title{Report GIP: \\ \textbf{The Software}}
 
@@ -34,27 +74,37 @@
 \begin{document}
 
 \maketitle
-\begin{figure}[ht]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{img/Gemini_Generated_Image_it4ridit4ridit4r.jpeg}
+    \includegraphics[width=0.9\textwidth]{img/Gemini_Generated_Image_it4ridit4ridit4r.jpeg}
     \label{fig:theSWTitle}
 \end{figure}
 
 \newpage
-\tableofcontents
+{\small\tableofcontents}
 \newpage
 
 \input{chapters/summary}
+\clearpage
 \input{chapters/intro}
+\clearpage
 \input{chapters/mercato}
+\clearpage
 \input{chapters/competitors}
+\clearpage
 \input{chapters/prodotto}
+\clearpage
 \input{chapters/operazioni}
+\clearpage
 \input{chapters/risk}
+\clearpage
 \input{chapters/finanze}
-\include{chapters/appendice}
 
+\clearpage
+\appendix
+\input{chapters/appendice}
 
-\printbibliography
+\clearpage
+\printbibliography[heading=bibintoc]
 
 \end{document}

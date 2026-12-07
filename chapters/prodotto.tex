@@ -2,15 +2,15 @@
 
 \emph{The Software} è un’applicazione locale e proprietaria che trasforma una repository in una mappa architetturale navigabile, permettendo a chi utilizza agenti AI per la programmazione di direzionare e revisionare il progetto da un livello più alto. In questa sezione descriviamo il prototipo, le scelte tecniche alla sua base, le funzioni previste e il modo in cui il prodotto genera ricavi.
 
-\paragraph{Proposta di Valore}
+\subsection{Proposta di valore}
 Gli agenti di IA producono codice più in fretta di quanto una persona riesca a rileggerlo. Quando lo sviluppatore non capisce più come è organizzato il progetto, fatica a dare indicazioni precise all’agente e deve chiedergli correzioni successive, spendendo tempo e token. \emph{The Software} riporta la discussione sulla struttura del progetto: prima di una modifica aiuta a decidere dove intervenire, dopo la modifica aiuta a verificare che cosa è cambiato.
 
 {
-\renewcommand{\arraystretch}{1.4}
-\begin{table}[htbp]
+\renewcommand{\arraystretch}{1.25}
+\begin{table}[!htbp]
 \centering
 \small
-\begin{tabularx}{\textwidth}{@{} l X X @{}}
+\begin{tabularx}{\textwidth}{@{} P{3.2cm} L L @{}}
 \toprule
 \textbf{Segmento} & \textbf{Bisogno} & \textbf{Cosa offre \emph{The Software}} \\
 \midrule
@@ -30,15 +30,15 @@ Una lavagna condivisa nel progetto, su cui discutere le scelte prima di affidarl
 \end{table}
 }
 
-\paragraph{Il Prototipo}
-Nell’alpha in uso ai fondatori l’utente apre un progetto presente sul proprio computer e ottiene subito una mappa dei suoi componenti. La mappa permette di esplorare dal generale (moduli) al particolare (codici) del progetto, e con la lavagna si riesce ad analizzare specifici componenti lasciando completa libertà all'utente. Esempio, prima di spostare una funzione, uno sviluppatore può indicare il modulo che dovrà contenerla e discutere con l'agente o il team quali collegamenti dovranno cambiare. La mappa del progetto si aggiorna da sola non appena il codice cambia.
+\subsection{Il prototipo}
+Nell’alpha in uso ai fondatori l’utente apre un progetto presente sul proprio computer e ottiene subito una mappa dei suoi componenti. La mappa permette di esplorare il progetto dal generale (moduli) al particolare (singoli file e funzioni), mentre la lavagna consente di analizzare componenti specifici lasciando completa libertà all'utente. Ad esempio, prima di spostare una funzione, uno sviluppatore può indicare il modulo che dovrà contenerla e discutere con l'agente o il team quali collegamenti dovranno cambiare. La mappa del progetto si aggiorna da sola non appena il codice cambia.
 
 {
-\renewcommand{\arraystretch}{1.4}
-\begin{table}[htbp]
+\renewcommand{\arraystretch}{1.25}
+\begin{table}[!htbp]
 \centering
 \small
-\begin{tabularx}{\textwidth}{@{} p{3.2cm} X X @{}}
+\begin{tabularx}{\textwidth}{@{} P{3.2cm} L L @{}}
 \toprule
 \textbf{Scelta} & \textbf{Vantaggio per l’utente} & \textbf{Effetto sul modello di business} \\
 \midrule
@@ -52,7 +52,7 @@ Agente scelto dall’utente &
 Si integra con l’agente che lo sviluppatore usa già, cloud o locale. &
 I costi dei modelli di IA restano a carico del fornitore dell’utente e non dipendiamo da un singolo fornitore. \\
 Supporto ai linguaggi modulare &
-Oggi sono supportati Godot, JavaScript e TypeScript; altri linguaggi si aggiungono nel tempo. &
+Oggi sono supportati Godot, JavaScript, TypeScript e C; altri linguaggi si aggiungono nel tempo. &
 Il mercato raggiungibile si amplia per gradi, partendo dai linguaggi più richiesti nella beta. \\
 \bottomrule
 \end{tabularx}
@@ -61,15 +61,15 @@ Il mercato raggiungibile si amplia per gradi, partendo dai linguaggi più richie
 \end{table}
 }
 
-\paragraph{Modello di Ricavo}
+\subsection{Modello di ricavo}
 Adottiamo un modello \emph{freemium}: la versione gratuita è il canale con cui raggiungiamo gli utenti, e una parte di loro passa al piano a pagamento. Il piano finanziario ipotizza una conversione dal 3\% al 5\%.
 
 {
-\renewcommand{\arraystretch}{1.4}
-\begin{table}[htbp]
+\renewcommand{\arraystretch}{1.25}
+\begin{table}[!htbp]
 \centering
 \small
-\begin{tabularx}{\textwidth}{@{} l X X X @{}}
+\begin{tabularx}{\textwidth}{@{} P{2.8cm} L L L @{}}
 \toprule
  & \textbf{Gratuito} & \textbf{Individuale} & \textbf{Team (in futuro)} \\
 \midrule
@@ -85,14 +85,12 @@ Funzioni avanzate & No & Sì, inclusa la revisione delle modifiche & Sì \\
 }
 
 Il canone individuale è pensato per una spesa che lo sviluppatore può sostenere da solo, anche all’interno di un team con un budget ridotto.
-Si ipotizza che il cliente ideale paghi già un proprio agente AI personale, che il nostro strumento affianca per migliorarne l'utilizzabilità.
+Si ipotizza che il cliente ideale paghi già un proprio agente di IA, che il nostro strumento affianca per renderne più efficace l'utilizzo.
 
 La promozione annuale da 50 € serve ad acquisire i primi abbonati durante il lancio. La licenza per postazione destinata alle aziende resta uno sviluppo successivo.
 
-\paragraph{Lancio}
-Useremo il progetto di esempio e la beta di gennaio 2027 per raggiungere i primi utenti
-e raccogliere riscontri sulle funzioni per cui pagherebbero. I dati raccolti con la beta
-verranno analizzati per capire di preciso cosa riservare al piano a pagamento prima del rilascio stabile.
+\subsection{Lancio}
+Useremo il progetto di esempio e la beta di gennaio 2027 per raggiungere i primi utenti e raccogliere riscontri sulle funzioni per cui pagherebbero. I dati raccolti con la beta verranno analizzati per stabilire con precisione quali funzioni riservare al piano a pagamento prima del rilascio stabile.
 
-\paragraph{Evoluzione Prevista}
-La prossima funzione è la revisione delle modifiche recenti, prevista per dicembre. Raccoglierà sulla mappa le parti del progetto toccate dall’ultima modifica, così chi rivede vede in un colpo d’occhio dove è intervenuto l’agente. In seguito \emph{The Software} potrà fornire all’agente il contesto architetturale della mappa. L’obiettivo è ridurre le richieste di correzione dovute a una scelta architetturale fraintesa dall’agente. Con un modello locale anche l’elaborazione dei prompt resta sulla macchina. Se l’utente collega un agente cloud, il contesto che gli affida viene elaborato dal relativo fornitore.
+\subsection{Evoluzione prevista}
+La prossima funzione è la revisione delle modifiche recenti, prevista per dicembre 2026. Raccoglierà sulla mappa le parti del progetto toccate dall’ultima modifica, così chi esegue la revisione individua a colpo d’occhio dove è intervenuto l’agente. In seguito \emph{The Software} potrà fornire all’agente il contesto architetturale della mappa. L’obiettivo è ridurre le richieste di correzione dovute a una scelta architetturale fraintesa dall’agente. Con un modello locale anche l’elaborazione dei prompt resta sulla macchina. Se l’utente collega un agente cloud, il contesto che gli affida viene elaborato dal relativo fornitore.

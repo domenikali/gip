@@ -26,9 +26,6 @@ make clean ##Per linux
 | 8         |                                                                                                                    | Luca S |
 | Appendice | Mappa empatia e pool                                                                                               | Leo    |
 
-* Riformattare il documento;
-* Verificare coerenza tra i capitoli;
-* Aggiungere tabella calcolo VAN e discounting;
 * Grafico stonks
 
 # Domande x la prof

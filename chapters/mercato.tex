@@ -1,9 +1,9 @@
 \section{Mercato}
-\paragraph{Quadro Globale}
- Nell'analisi Octoverse di GitHub, vengono contati oltre 225 milioni di utenti nel mondo \cite{Github_m} e i numeri sono in crescita. Grazie ai nuovi strumenti forniti dall'IA inoltre scrivere codice e creare nuovi progetti è diventato più veloce e soprattutto più accessibile, come ci conferma l'analisi di GitHub sottolineando che nel 2026 sono stati fatti più commit che nel 2024 e 2025 messi insieme \cite{Github_m}. La tabella \ref{tab:stime-mercato-mondiale} inquadra il settore in cui lavorano. Le cinque rilevazioni coprono attività in parte sovrapposte e includono anche acquisti estranei al nostro prodotto, gli ultimi due dati invece sono quelli che ci riguardano maggiormente. Le previsioni di vendita partono dal numero di utenti gratuiti e dalla quota che passa al piano a pagamento. 
- \begin{table}[htbp]
+\subsection{Quadro globale}
+Nell'analisi Octoverse di GitHub vengono contati oltre 225 milioni di utenti nel mondo \cite{Github_m} e i numeri sono in crescita. Grazie ai nuovi strumenti di IA, inoltre, scrivere codice e creare nuovi progetti è diventato più veloce e soprattutto più accessibile: la stessa analisi di GitHub sottolinea che nel 2026 sono stati fatti più commit che nel 2024 e 2025 messi insieme \cite{Github_m}. La Tabella~\ref{tab:stime-mercato-mondiale} inquadra il settore in cui operiamo. Le cinque rilevazioni coprono attività in parte sovrapposte e includono anche acquisti estranei al nostro prodotto; le ultime due, relative agli strumenti di IA per il codice, sono quelle che ci riguardano più da vicino. Le previsioni di vendita partono dal numero di utenti gratuiti e dalla quota che passa al piano a pagamento. 
+\begin{table}[htbp]
 \centering
-\begin{tabularx}{\textwidth}{@{} X r r @{}}
+\begin{tabularx}{\textwidth}{@{} L r r @{}}
 \toprule
 \textbf{Ambito mondiale} & \textbf{Stima di partenza} & \textbf{Previsione} \\
 \midrule
@@ -18,21 +18,20 @@ AI code tools market \cite{fortune_2} & 10,06 (2026) & 70,55 (2034) \\
 \label{tab:stime-mercato-mondiale}
 \end{table}
 
-\paragraph{Mercato Italiano}
-Nel 2024 il campione WebSoft di Mediobanca, che comprende anche servizi web e piattaforme digitali, ha generato 43,4 miliardi di euro di fatturato aggregato \cite{mediobanca}. La figura~\ref{fig:mercato-italia} mostra i primi cinque gruppi della classifica, che insieme hanno generato circa 9,7 miliardi di euro. Il confronto si concentra sui grandi operatori del campione WebSoft; per la dimensione dell'intera filiera italiana del software, nel 2025 il Politecnico di Milano conta oltre 27.000 imprese e un fatturato complessivo di 75,9 miliardi di euro.
-L'Osservatorio segnala inoltre la frammentazione del settore \cite{polimi}. Per questo partiamo dal singolo sviluppatore, che può provare il prodotto in autonomia anche all'interno di un team con un budget ridotto.
+\subsection{Mercato italiano}
+Nel 2024 il campione WebSoft di Mediobanca, che comprende anche servizi web e piattaforme digitali, ha generato 43,4 miliardi di euro di fatturato aggregato \cite{mediobanca}. La Figura~\ref{fig:mercato-italia} mostra i primi cinque gruppi della classifica, che insieme hanno generato circa 9,7 miliardi di euro. Il confronto si concentra sui grandi operatori del campione WebSoft; per la dimensione dell'intera filiera italiana del software, nel 2025 il Politecnico di Milano conta oltre 27.000 imprese e un fatturato complessivo di 75,9 miliardi di euro. L'Osservatorio segnala inoltre la frammentazione del settore \cite{polimi}. Per questo partiamo dal singolo sviluppatore, che può provare il prodotto in autonomia anche all'interno di un team con un budget ridotto.
 
-È particolarmente interessante un'analisi dell'ISTAT che sottolinea come l’introduzione dell’intelligenza artificiale nelle imprese con almeno 10 addetti registri nell’ultimo anno una crescita significativa, dall’8,2\% del 2024 al 16,4\% del 2025 (era il 5,0\% nel 2023). La mancanza di competenze adeguate frena però l’adozione dell’IA in quasi il 60\% delle aziende che hanno valutato ma poi non realizzato investimenti in IA \cite{ISTAT_m}. Il nostro prodotto si propone di colmare questa lacuna, fornendo strumenti e risorse per facilitare l'adozione dell'IA nello sviluppo software, anche per le aziende che non dispongono di competenze interne specifiche.
+È particolarmente interessante un'analisi dell'ISTAT, secondo cui l’adozione dell’intelligenza artificiale nelle imprese con almeno 10 addetti ha registrato nell’ultimo anno una crescita significativa, dall’8,2\% del 2024 al 16,4\% del 2025 (era il 5,0\% nel 2023). La mancanza di competenze adeguate frena però l’adozione dell’IA in quasi il 60\% delle aziende che hanno valutato ma poi non realizzato investimenti in IA \cite{ISTAT_m}. Il nostro prodotto si propone di colmare questa lacuna, fornendo strumenti e risorse per facilitare l'adozione dell'IA nello sviluppo software, anche per le aziende che non dispongono di competenze interne specifiche.
 
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
     \begin{minipage}[t]{0.50\textwidth}
     \centering
     \begin{tikzpicture}
     \begin{axis}[
         xbar,
-        width=\linewidth,
+        width=0.92\linewidth,
         height=5.5cm,
         title={(a) Primi 5 gruppi IT (2024)},
         title style={font=\footnotesize\bfseries},
@@ -76,7 +75,7 @@ L'Osservatorio segnala inoltre la frammentazione del settore \cite{polimi}. Per 
     \begin{tikzpicture}
     \begin{axis}[
         ybar,
-        width=\linewidth,
+        width=0.92\linewidth,
         height=5.5cm,
         title={(b) Adozione IA nelle imprese},
         title style={font=\footnotesize\bfseries},
@@ -109,7 +108,7 @@ L'Osservatorio segnala inoltre la frammentazione del settore \cite{polimi}. Per 
 
 
 
-\paragraph{Inquadramento ATECO 2025}
+\subsection{Inquadramento ATECO 2025}
 
 Nella classificazione ATECO 2025, l'attività di The Software rientra nel codice 58.29.00 (Edizione di altri software), che identifica la creazione, pubblicazione e concessione in licenza o abbonamento di un prodotto software proprietario destinato al mercato. È stato invece escluso il codice 62.10.00 (Attività di programmazione informatica), precedentemente 62.01.00, dato che le note ISTAT lo riservano allo sviluppo, alla modifica e alla manutenzione di software su commessa per conto terzi, escludendo la vendita di propri prodotti \cite{ISTAT_ATECO}.
 
