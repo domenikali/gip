@@ -25,3 +25,14 @@ make clean ##Per linux
 | 7         | Aggiungere Azioni ed Immagini (approfondire rischi)                                                                | Luca Z |
 | 8         |                                                                                                                    | Luca S |
 | Appendice | Mappa empatia e pool                                                                                               | Leo    |
+
+* Riformattare il documento;
+* Verificare coerenza tra i capitoli;
+* Aggiungere tabella calcolo VAN e discounting;
+* Grafico stonks
+
+# Domande x la prof
+* Le forze di porter e l'analisi SWOT possono essere esplicitamente scritte nel testo o è preferibile lasciarle come testo libero (cioè senza titolo "forze di porter")
+* Se nel caso di app vuole la spiegazione delle singole feature e se si, vanno nel testo o nell'appendice
+* Piano finanziario è ok e/o coerente? 👉👈🥺 ad esempio se fattore di sconto è corretto al 3%
+

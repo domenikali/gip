@@ -1,6 +1,6 @@
 \section{Mercato}
 \paragraph{Quadro Globale}
- Nel terzo trimestre del 2025 SlashData stimava 48,4 milioni di sviluppatori nel mondo \cite{SlashData}. La tabella \ref{tab:stime-mercato-mondiale} inquadra il settore in cui lavorano. Le tre rilevazioni coprono attività in parte sovrapposte e includono acquisti estranei al nostro prodotto. Le previsioni di vendita partono dal numero di utenti gratuiti e dalla quota che passa al piano a pagamento. 
+ Nell'analisi Octoverse di GitHub, vengono contati oltre 225 milioni di utenti nel mondo \cite{Github_m} e i numeri sono in crescita. Grazie ai nuovi strumenti forniti dall'IA inoltre scrivere codice e creare nuovi progetti è diventato più veloce e soprattutto più accessibile, come ci conferma l'analisi di GitHub sottolineando che nel 2026 sono stati fatti più commit che nel 2024 e 2025 messi insieme \cite{Github_m}. La tabella \ref{tab:stime-mercato-mondiale} inquadra il settore in cui lavorano. Le cinque rilevazioni coprono attività in parte sovrapposte e includono anche acquisti estranei al nostro prodotto, gli ultimi due dati invece sono quelli che ci riguardano maggiormente. Le previsioni di vendita partono dal numero di utenti gratuiti e dalla quota che passa al piano a pagamento. 
  \begin{table}[htbp]
 \centering
 \begin{tabularx}{\textwidth}{@{} X r r @{}}
@@ -10,54 +10,107 @@
 Mercato del software \cite{fortune}  & 830,8 (2025) & 2.212,2 (2034) \\
 Servizi di sviluppo software \cite{business} & 497,2 (2025) & 860,9 (2030) \\
 Intelligenza artificiale \cite{UN} & 189 (2023) & 4.800 (2033) \\
+AI code tools market \cite{GMI_m}  & 9,50 (2026) & 62,30 (2035) \\
+AI code tools market \cite{fortune_2} & 10,06 (2026) & 70,55 (2034) \\
 \bottomrule
 \end{tabularx}
 \caption{Stime mondiali in miliardi di dollari USA, con l'anno di riferimento.}
 \label{tab:stime-mercato-mondiale}
 \end{table}
 
- \paragraph{Mercato Italiano}
-Nel 2024 il campione WebSoft di Mediobanca, che comprende anche servizi web e piattaforme digitali, ha generato 43,4 miliardi di euro di fatturato aggregato \cite{mediobanca}. La figura~\ref{fig:ricavi-primi-cinque} mostra i primi cinque gruppi della classifica, che insieme hanno generato circa 9,7 miliardi di euro. Il confronto si concentra sui grandi operatori del campione WebSoft; per la dimensione dell'intera filiera italiana del software, nel 2025 il Politecnico di Milano conta oltre 27.000 imprese e un fatturato complessivo di 75,9 miliardi di euro. L'Osservatorio segnala inoltre la frammentazione del settore \cite{polimi}. Per questo partiamo dal singolo sviluppatore, che può provare il prodotto in autonomia anche all'interno di un team con un budget ridotto.
+\paragraph{Mercato Italiano}
+Nel 2024 il campione WebSoft di Mediobanca, che comprende anche servizi web e piattaforme digitali, ha generato 43,4 miliardi di euro di fatturato aggregato \cite{mediobanca}. La figura~\ref{fig:mercato-italia} mostra i primi cinque gruppi della classifica, che insieme hanno generato circa 9,7 miliardi di euro. Il confronto si concentra sui grandi operatori del campione WebSoft; per la dimensione dell'intera filiera italiana del software, nel 2025 il Politecnico di Milano conta oltre 27.000 imprese e un fatturato complessivo di 75,9 miliardi di euro.
+L'Osservatorio segnala inoltre la frammentazione del settore \cite{polimi}. Per questo partiamo dal singolo sviluppatore, che può provare il prodotto in autonomia anche all'interno di un team con un budget ridotto.
+
+È particolarmente interessante un'analisi dell'ISTAT che sottolinea come l’introduzione dell’intelligenza artificiale nelle imprese con almeno 10 addetti registri nell’ultimo anno una crescita significativa, dall’8,2\% del 2024 al 16,4\% del 2025 (era il 5,0\% nel 2023). La mancanza di competenze adeguate frena però l’adozione dell’IA in quasi il 60\% delle aziende che hanno valutato ma poi non realizzato investimenti in IA \cite{ISTAT_m}. Il nostro prodotto si propone di colmare questa lacuna, fornendo strumenti e risorse per facilitare l'adozione dell'IA nello sviluppo software, anche per le aziende che non dispongono di competenze interne specifiche.
 
 
 \begin{figure}[htbp]
-\centering
-\begin{tikzpicture}
-\begin{axis}[
-    xbar,
-    width=0.9\textwidth,
-    height=8cm,
-    xmin=0,
-    xmax=3.5,
-    clip=false,
-    xlabel={Miliardi di euro},
-    symbolic y coords={
-        {Z Holding (Zucchetti)},
-        Almaviva,
-        Engineering,
-        Reply,
-        SeSa
-    },
-    ytick=data,
-    xtick={0,1,2,3},
-    nodes near coords,
-    nodes near coords align={horizontal},
-    every node near coord/.append style={font=\small},
-    bar width=12pt,
-    enlarge y limits={abs=0.7},
-    axis lines=left,
-    y dir=reverse,
-]
-\addplot[fill=blue!55, draw=blue!70] coordinates {
-    (1.218,{Z Holding (Zucchetti)})
-    (1.266,Almaviva)
-    (1.717,Engineering)
-    (2.296,Reply)
-    (3.215,SeSa)
-};
-\end{axis}
-\end{tikzpicture}
-\caption{Ricavi 2024 dei primi cinque gruppi della classifica italiana, in miliardi di euro. Elaborazione sui dati di Mediobanca}
-\label{fig:ricavi-primi-cinque}
-\end{figure}
+    \centering
+    \begin{minipage}[t]{0.50\textwidth}
+    \centering
+    \begin{tikzpicture}
+    \begin{axis}[
+        xbar,
+        width=\linewidth,
+        height=5.5cm,
+        title={(a) Primi 5 gruppi IT (2024)},
+        title style={font=\footnotesize\bfseries},
+        xmin=0,
+        xmax=4.0,
+        clip=false,
+        xlabel={Miliardi di euro},
+        label style={font=\scriptsize},
+        tick label style={font=\scriptsize},
+        yticklabel style={align=right},
+        symbolic y coords={
+            {Z Holding\\(Zucchetti)},
+            Almaviva,
+            Engineering,
+            Reply,
+            SeSa
+        },
+        ytick=data,
+        xtick={0,1,2,3},
+        nodes near coords,
+        nodes near coords align={horizontal},
+        every node near coord/.append style={font=\scriptsize},
+        bar width=9pt,
+        enlarge y limits={abs=0.6},
+        axis lines=left,
+        y dir=reverse,
+    ]
+    \addplot[fill=blue!55, draw=blue!70] coordinates {
+        (1.22,{Z Holding\\(Zucchetti)})
+        (1.27,Almaviva)
+        (1.72,Engineering)
+        (2.30,Reply)
+        (3.22,SeSa)
+    };
+    \end{axis}
+    \end{tikzpicture}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.46\textwidth}
+    \centering
+    \begin{tikzpicture}
+    \begin{axis}[
+        ybar,
+        width=\linewidth,
+        height=5.5cm,
+        title={(b) Adozione IA nelle imprese},
+        title style={font=\footnotesize\bfseries},
+        ymin=0,
+        ymax=21,
+        ylabel={Imprese (\%)},
+        label style={font=\scriptsize},
+        tick label style={font=\scriptsize},
+        symbolic x coords={2023, 2024, 2025},
+        xtick=data,
+        nodes near coords={\pgfmathprintnumber\pgfplotspointmeta\%},
+        every node near coord/.append style={font=\scriptsize\bfseries},
+        bar width=18pt,
+        enlarge x limits=0.28,
+        axis lines=left,
+        ymajorgrids=true,
+        grid style=dashed,
+    ]
+    \addplot[fill=blue!55, draw=blue!70] coordinates {
+        (2023, 5.0)
+        (2024, 8.2)
+        (2025, 16.4)
+    };
+    \end{axis}
+    \end{tikzpicture}
+    \end{minipage}
+    \caption{(a) Ricavi 2024 dei primi cinque gruppi della classifica italiana WebSoft, in miliardi di euro \cite{mediobanca}. (b) Quota di imprese italiane ($\geq 10$ addetti) che utilizzano tecnologie di intelligenza artificiale, 2023--2025 \cite{ISTAT_m}.}
+    \label{fig:mercato-italia}
+    \end{figure}
+
+
+
+\paragraph{Inquadramento ATECO 2025}
+
+Nella classificazione ATECO 2025, l'attività di The Software rientra nel codice 58.29.00 (Edizione di altri software), che identifica la creazione, pubblicazione e concessione in licenza o abbonamento di un prodotto software proprietario destinato al mercato. È stato invece escluso il codice 62.10.00 (Attività di programmazione informatica), precedentemente 62.01.00, dato che le note ISTAT lo riservano allo sviluppo, alla modifica e alla manutenzione di software su commessa per conto terzi, escludendo la vendita di propri prodotti \cite{ISTAT_ATECO}.
+
 
