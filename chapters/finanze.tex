@@ -2,7 +2,6 @@
 \paragraph{Capitale iniziale}
 Ognuno dei sei fondatori versa 1.000 €. Prevediamo 3.000 € di capitale sociale e 3.000 € di finanziamento soci infruttifero, da rimborsare nel 2029. Dedichiamo 1.000 € all’apertura della società. I restanti 5.000 € alimentano la cassa iniziale per l’attività e gli imprevisti. Nel triennio utilizziamo i nostri computer e lavoriamo senza stipendio. In questo modo avviamo il progetto senza investitori esterni mantenendo il 100\% delle quote.
 
-
 \begin{table}[htbp]
 \centering
 \begin{tabularx}{\textwidth}{@{} X r r r @{}}
@@ -42,7 +41,7 @@ Totale spese operative & 5.543 & 11.303 & 24.238 \\
 Margine operativo lordo (EBITDA) & $-1.116$ & 16.730 & 73.139 \\
 Ammortamento delle spese di apertura & 200 & 200 & 200 \\
 Risultato operativo e ante imposte (EBIT = EBT) & $-1.316$ & 16.530 & 72.939 \\
-Imposte stimate di competenza & 0 & 4.296 & 20.305 \\
+Imposte stimate di competenza & 0 & 4.296 & 20.350 \\
 Utile netto & $-1.316$ & 12.234 & 52.589 \\
 \bottomrule
 \end{tabularx}
@@ -62,10 +61,10 @@ m = \frac{10}{1{,}22} \times 12 \times (1 - 0{,}10)
 N_{2027} = \left\lceil \frac{5.100}{m} \right\rceil = 58.
 \]
 
-Servono quindi 58 abbonati medi per coprire i costi operativi prima degli ammortamenti. Il piano ne  prevede 45 e chiude l’anno con un EBITDA di circa -1.116 euro. Nel 2028 la soglia sale a 85 abbonati medi, contro i 285 previsti. È il primo esercizio con EBITDA e utile netto positivi. Il mese del pareggio dipenderà da quando arriveranno gli abbonamenti nel corso dell’anno. 
+Servono quindi 58 abbonati medi per coprire i costi operativi prima degli ammortamenti. Il piano ne prevede 45 e chiude l’anno con un EBITDA di circa $-1.116$ euro. Nel 2028 i costi fissi salgono a 8.500 € e la soglia annua diventa di 97 abbonati medi, ampiamente superata dai 285 previsti. È il primo esercizio con EBITDA e utile netto positivi: considerando anche il recupero del disavanzo operativo del 2027 (1.116 €), il pareggio cumulato si raggiunge a quota 109 abbonati annuali, pari a circa 16–17 mesi dall'avvio.
 
 \paragraph{Flussi di cassa}
-Nel modello le imposte si versano l’anno successivo alla maturazione. Il rimborso ai soci riduce la cassa nel 2029 e lascia invariato il risultato economico dell’esercizio.
+Nel modello le imposte maturano per competenza e si versano nell’esercizio successivo. L’apporto iniziale dei soci (6.000 €) e il successivo rimborso del finanziamento infruttifero (3.000 € nel 2029) incidono sulla liquidità disponibile ma non sulla redditività operativa del progetto, che viene isolata per il calcolo del valore attuale netto.
 
 \begin{table}[htbp]
 \centering
@@ -77,17 +76,50 @@ Cassa a inizio periodo & 0 & 5.000 & 3.884 & 20.614 \\
 Apporti dei soci / rimborso del prestito & 6.000 & 0 & 0 & $-3.000$ \\
 Spese di apertura & $-1.000$ & 0 & 0 & 0 \\
 Incassi meno spese operative & 0 & $-1.116$ & 16.730 & 73.139 \\
-Imposte versate & 0 & 0 & 0 & $-4.815$ \\
+Imposte versate & 0 & 0 & 0 & $-4.296$ \\
 \midrule
-Cassa a fine periodo & 5.000 & 3.884 & 20.350 & 86.457 \\
+Cassa a fine periodo & 5.000 & 3.884 & 20.614 & 86.457 \\
 \bottomrule
 \end{tabularx}
-\caption{Saldi di fine esercizio. A fine 2029 restano 20.350 € di imposte da versare.}
+\caption{Saldi di fine esercizio. A fine 2029 restano 20.350 € di imposte di competenza 2029 da versare nel 2030.}
 \label{tab:movimenti-cassa}
 \end{table}
 
+\paragraph{Valore Attuale Netto (VAN)}
+Per valutare la creazione di valore del progetto attualizziamo i flussi di cassa operativi al netto delle imposte effettivamente versate ($FC_t$), partendo dall'uscita di apertura di 1.000 € ($t = 0$) e includendo nel 2030 ($t = 4$) il pagamento del saldo fiscale maturato nel 2029 (20.350 €). Escludiamo i movimenti finanziari con i soci e non attribuiamo alcun valore terminale oltre l'orizzonte di piano.
+
+\[
+\text{VAN} = \sum_{t=0}^{4} FC_t \cdot d_t,
+\qquad
+d_t = \frac{1}{(1 + r)^t}.
+\]
+
+Trattandosi di un'iniziativa autofinanziata interamente con liquidità personale dei fondatori, senza ricorso a debito oneroso né a investitori istituzionali, si può ipotizzare un tasso di attualizzazione $r$ pari al \textbf{3\%}, allineato al rendimento medio dei titoli di Stato dell'area Euro.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{} X r r r @{}}
+\toprule
+\textbf{Periodo ($t$)} & \textbf{Flusso operativo ($FC_t$)} & \textbf{Fattore di sconto $d_t$ (3\%)} & \textbf{Valore attuale (3\%)} \\
+\midrule
+Avvio ($t = 0$) & $-1.000$ & 1,0000 & $-1.000$ \\
+2027 ($t = 1$) & $-1.116$ & 0,9709 & $-1.084$ \\
+2028 ($t = 2$) & 16.730 & 0,9426 & 15.769 \\
+2029 ($t = 3$) & 68.844 & 0,9151 & 63.002 \\
+2030 ($t = 4$, saldo imposte 2029) & $-20.350$ & 0,8885 & $-18.081$ \\
+\midrule
+\textbf{Totale (VAN)} & & & \textbf{58.606} \\
+\bottomrule
+\end{tabularx}
+\caption{Calcolo del Valore Attuale Netto (euro) al tasso di attualizzazione del 3\%.}
+\label{tab:calcolo-van}
+\end{table}
+
+Nello scenario base il VAN al 3\% è pari a \textbf{58.606 €}, confermando che i flussi operativi netti generati nel triennio ripagano ampiamente l'investimento iniziale di costituzione e producono un surplus significativo rispetto a un impiego finanziario privo di rischio.
+
 \paragraph{Analisi di Sensitività}
-Abbiamo variato del 40\% il numero di abbonati in ciascun anno, mantenendo invariati il canone ordinario e i costi fissi. Con il 40\% di abbonati in meno, nel 2027 restano in cassa 3.290 €. Se  le conversioni si avvicinassero a questo scenario, rivedremmo il budget pubblicitario prima di aumentarlo nel secondo anno.
+Per verificare la tenuta del piano rispetto all'incertezza commerciale, abbiamo variato del $\pm 40\%$ il numero di abbonati medi in ciascun anno, mantenendo invariati il canone ordinario e i costi fissi. Anche nello scenario pessimistico la cassa resta sempre positiva (con un minimo di 2.290 € a fine 2027) e il VAN al 3\% si mantiene ampiamente positivo a \textbf{27.082 €}. Se nel corso del primo anno le conversioni si avvicinassero a tale soglia, rivedremmo il budget pubblicitario prima di incrementarlo nel 2028.
 
 \begin{table}[htbp]
 \centering
@@ -98,15 +130,14 @@ Abbiamo variato del 40\% il numero di abbonati in ciascun anno, mantenendo invar
 \midrule
 Abbonati medi nel 2029 & 594 & 990 & 1.386 \\
 Ricavi nel 2029 (euro) & 58.426 & 97.377 & 136.328 \\
-Utile netto nel 2029 (euro) & 28.756 & 54.031 & 79.306 \\
-Cassa a fine 2027 (euro) & 3.290 & 4.884 & 6.477 \\
+Utile netto nel 2029 (euro) & 27.314 & 52.589 & 77.864 \\
+Cassa a fine 2027 (euro) & 2.290 & 3.884 & 5.477 \\
 Primo anno con EBITDA positivo & 2028 & 2028 & 2027 \\
-Valore attuale netto al 3\% (euro) & 29.855 & 61.379 & 92.848 \\
+Valore attuale netto al 3\% (euro) & 27.082 & 58.606 & 90.118 \\
 \bottomrule
 \end{tabularx}
 \caption{Effetto della variazione degli abbonati alle condizioni del piano ordinario.}
 \label{tab:sensibilita-abbonati}
 \end{table}
 
-
-Per il valore attuale netto (VAN) partiamo dalla spesa di apertura di 1.000 € e scontiamo al 3\% i flussi operativi dopo le imposte pagate. Includiamo nel 2030 il solo saldo fiscale del 2029 ed  escludiamo apporti e rimborsi ai soci. Non attribuiamo un valore residuo all’attività. Nello scenario base il VAN è di circa 61.400 €. La diffusione della promozione resta una variabile commerciale  importante. Un anno a 50 € lascia circa 36,89 € dopo IVA e commissioni, contro 88,52 € per dodici mensilità ordinarie. Durante il lancio registreremo quante persone scelgono ciascuna formula per aggiornare la previsione.
+Oltre ai volumi di conversione, la diffusione della promozione annuale resta una variabile commerciale determinante: un abbonamento annuale a 50 € lascia circa 36,89 € dopo IVA e commissioni, contro 88,52 € per dodici mensilità ordinarie. Durante il lancio monitoreremo la ripartizione tra le due formule per aggiornare le proiezioni di cassa e il VAN.
