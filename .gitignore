@@ -9,3 +9,5 @@
 *.fls
 *.blg
 *.bblbuild/
+*.bbl
+*ERROR*
