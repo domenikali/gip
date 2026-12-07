@@ -1,39 +1,100 @@
 \section{Concorrenza e Posizionamento}
+\emph{The Software} mira a colmare il divario tra velocità di generazione del codice e comprensione architetturale, rivolgendosi a sviluppatori, piccoli team iterativi e project manager che necessitano di governare l'evoluzione del repository in locale senza accumulare debito cognitivo.
+In quest paragrafo si analizzano i competitor esistenti, l'intensità di concorrenza nel settore e il posizionamento della nostra soluzione.
 
-Chi sviluppa con l’IA può già affidare una modifica a un agente, chiedere un diagramma del repository o modellare l’architettura in un ambiente dedicato. Il confronto dipende dal momento in cui lo strumento entra nel lavoro del team. La tabella \ref{tab:alternative} confronta anche le modalità di esecuzione. 
+\paragraph{Analisi delle 5 Forze Competitive di Porter}
+Per valutare l'attrattività e la profittabilità del segmento degli strumenti di sviluppo assistito da IA, si analizzano le cinque pressioni competitive del settore:
+\begin{itemize}
+    \item \textbf{Rivalità tra concorrenti esistenti (Alta):} Il mercato degli IDE AI-native è fortemente competitivo e focalizzato sulla velocità di generazione del codice. Tuttavia, l'offerta è appiattita sull'editing testuale, puntando sempre a facilitare l'agente nella generazione del codice ma lasciando scoperto il problema del debito cognitivo.
+    \item \textbf{Barriere dei nuovi entranti (Media):} Le barriere tecnologiche per creare plugin o wrapper AI sono basse, ma sviluppare un motore di analisi architetturale deterministico e grafico richiede elevate competenze ingegneristiche. L'esecuzione locale e la compatibilità con agenti esterni (\emph{BYO Agent}) creano una barriera legata alla privacy da gestire in modo trasparente.
+    \item \textbf{Minaccia di prodotti sostitutivi (Medio-Alta):} L'alternativa principale è l'uso di chat LLM generiche per farsi spiegare il codice a posteriori o l'uso di lavagne statiche (es. Eraser.io) e documentazione manuale. Tali soluzioni non si sincronizzano con l'evoluzione del codice e comportano un elevato spreco di token.
+    \item \textbf{Potere contrattuale dei fornitori (Basso):} A differenza dei competitor SaaS che dipendono dai listini dei provider LLM (OpenAI, Anthropic), l'architettura \emph{BYO Agent} di \emph{The Software} permette all'utente di collegare il proprio agente, azzerando la dipendenza della startup dai fornitori di modelli.
+    \item \textbf{Potere contrattuale dei clienti (Medio-Alto):} Sviluppatori e piccoli team hanno costi di passaggio bassi e richiedono piani freemium o trial. Una volta mappata l'architettura e accumulato lo storico delle decisioni progettuali nel repository, si genera tuttavia un forte \emph{lock-in} positivo legato al contesto conservato.
+\end{itemize}
+
+\paragraph{Curva di Valore e Posizionamento Strategico}
+Chi sviluppa con l’IA può già affidare una modifica a un agente, chiedere un diagramma del repository o modellare l’architettura in un ambiente dedicato. Il confronto dipende dal momento in cui lo strumento entra nel lavoro del team. La Tabella~\ref{tab:alternative} confronta anche le modalità di esecuzione.
+
+\emph{Catio} è il confronto più vicino sul piano della progettazione con agenti. Su AWS Marketplace il contratto Enterprise di un mese è quotato a 20.000 dollari USA, con una tariffa per gli eventuali consumi aggiuntivi. Il nostro listino individuale si rivolge a chi vuole esaminare un repository in locale e può decidere l’acquisto in autonomia.
+
 \definecolor{Mycolor}{HTML}{C9F7FD}
 
-{
-\renewcommand{\arraystretch}{1.5}
-
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
-\begin{tabularx}{\textwidth}{@{} l X @{}}
+\small
+\renewcommand{\arraystretch}{1.45}
+\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{2.8cm} X @{}}
 \toprule
-\textbf{Strumento} & \textbf{Ruolo nel lavoro dello sviluppatore} \\
+\textbf{Strumento} & \textbf{Categoria} & \textbf{Ruolo nel lavoro dello sviluppatore} \\
 \midrule
-Cursor, Replit, GitHub Copilot  \cite{github}&
-L'utente descrive una modifica e l'agente interviene sul codice. La revisione parte dalle modifiche proposte. \\
+Cursor, Replit, GitHub Copilot \cite{github} & IDE AI-Native e Spec-Driven &
+L'utente descrive una modifica (o parte da una issue) e l'agente interviene sul codice. La revisione parte dalle modifiche proposte su file e diff testuali. \\
 
-GitDiagram \cite{gitdiagram}&
-Da un repository GitHub ricava un diagramma interattivo per orientarsi nel progetto. \\
+Repowise, GitDiagram \cite{gitdiagram} & Code Graph e Architettura &
+Ricavano grafi o diagrammi interattivi del repository per orientarsi nelle dipendenze (GitDiagram come viewer cloud rapido; Repowise anche con analisi delle PR). \\
 
-Enterprise Architect\cite{sparx} &
-Offre modellazione UML e tracciabilità tra progetto e implementazione. \\
+CodeScene \cite{codescene} & Analisi Evolutiva e Code Health &
+Analizza la storia Git del repository per individuare l'accumulo di debito tecnico e i file più critici nel tempo. \\
 
-Catio \cite{catio} &
-Mappa i sistemi esistenti e aiuta a tradurre scelte architetturali in specifiche per gli agenti. \\
+Catio \cite{catio}, Enterprise Architect \cite{sparx} & Governance e Modellazione Enterprise &
+Presidiano la progettazione pre-codice e la tracciabilità (Enterprise Architect tramite modellazione UML tradizionale; Catio tramite specifiche cloud per agenti). \\
 
 \rowcolor{Mycolor}
-\textbf{The Software} &
-Nell'alpha si naviga dal progetto al sorgente in locale. L'obiettivo successivo è rivedere sulla stessa mappa le modifiche proposte dall'agente scelto dall'utente. \\
+\textbf{The Software} & \textbf{Visual Architecture Locale} &
+Nel MVP si naviga dal progetto al sorgente in locale. L'obiettivo successivo è rivedere sulla stessa mappa le modifiche proposte dall'agente scelto dall'utente. \\
 \bottomrule
 \end{tabularx}
-\caption{Alternative considerate e posizione prevista per il nostro prodotto.}
+\caption{Alternative considerate per categoria e posizione prevista per il nostro prodotto.}
 \label{tab:alternative}
 \end{table}
-}
 
+Per sintetizzare il differenziale competitivo di \emph{The Software} rispetto ai cinque benchmark più rappresentativi e moderni delle categorie individuate in Tabella~\ref{tab:alternative} (\textbf{Cursor}, \textbf{GitHub Copilot}, \textbf{Repowise}, \textbf{CodeScene} e \textbf{Catio}), è stata elaborata la matrice comparativa riportata in Tabella~\ref{tab:curva_valore}.
+Ciascun parametro è valutato su una scala qualitativa a cinque livelli (\emph{Basso}, \emph{Medio-basso}, \emph{Medio}, \emph{Medio-alto}, \emph{Alto}) che esprime il grado di valore offerto all'utente finale. Per il criterio relativo al \textbf{costo}, la scala misura l'accessibilità economica: un valore \emph{Alto} corrisponde a un prezzo contenuto e sostenibile per il singolo professionista o piccolo team, mentre un valore \emph{Basso} riflette listini elevati tipici del segmento Enterprise. 
 
-\paragraph{Il Caso Catio} È il confronto più vicino sul piano della progettazione con agenti. Su AWS Marketplace il contratto Enterprise di un mese è quotato a 20.000 dollari USA, con una tariffa per gli eventuali consumi aggiuntivi. Il nostro listino individuale si rivolge a chi vuole esaminare un repository in locale e può decidere l’acquisto in autonomia.
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.1}
+\setlength{\aboverulesep}{0.4ex}
+\setlength{\belowrulesep}{0.4ex}
+\begin{tabular}{@{} l c c c c c c @{}}
+\toprule
+\textbf{Fattore Competitivo} & \textbf{\shortstack{The\\Software}} & \textbf{Cursor} & \textbf{\shortstack{GitHub\\Copilot}} & \textbf{Repowise} & \textbf{CodeScene} & \textbf{Catio} \\
+\midrule
+Preview architetturale pre-codice & \textbf{Alto} & Medio-basso & Medio & Basso & Basso & Alto \\
+Esecuzione locale & \textbf{Alto} & Medio & Medio-basso & Medio-alto & Medio & Basso \\
+Integrazione agenti e spec-driven & \textbf{Alto} & Alto & Alto & Medio-alto & Medio-basso & Medio-alto \\
+Review modulare a blocchi componibili & \textbf{Alto} & Medio-alto & Medio-alto & Medio & Medio & Medio \\
+Interfaccia grafica developer-friendly & \textbf{Alto} & Basso & Basso & Medio-alto & Medio-alto & Alto \\
+Infrastruttura Cloud e inferenza AI & \textbf{Medio-Basso} & Alto & Alto & Medio & Medio-alto & Alto \\
+Editing testuale e autocompletamento & \textbf{Medio-Basso} & Alto & Alto & Medio-basso & Medio-basso & Medio-alto \\
+Accessibilità economica (Costo) & \textbf{Medio-alto} & Medio-basso & Medio & Medio-alto & Medio & Basso \\
+\bottomrule
+\end{tabular}
+\caption{Valutazione comparativa dei fattori competitivi rispetto ai cinque principali competitor.}
+\label{tab:curva_valore}
+\end{table}
 
+Dall'analisi dei listini emergono due fasce distinte: gli assistenti AI e i tool di analisi del codice si collocano mediamente tra i 15 e i 30 dollari al mese per utente nei piani regolari, mentre le piattaforme di controllo architetturale pre-codice come Catio raggiungono i 20.000 dollari mensili in ambito Enterprise. 
+
+In questo scenario, il posizionamento di prezzo ottimale (\emph{sweet spot}) per \emph{The Software} si colloca indicativamente nella fascia compresa tra \textbf{5 € e 15 € al mese}, sebbene la validazione puntuale dei margini, dei volumi di break-even e della struttura dei ricavi sia rimandata alla sezione dedicata al Piano Economico-Finanziario.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{img/curva_valore.pdf}
+\caption{Curva di Valore: confronto tra \emph{The Software} e i principali competitor di mercato.}
+\label{fig:curva_valore}
+\end{figure}
+
+\paragraph{Analisi SWOT}
+Per sintetizzare le evidenze emerse dal confronto competitivo, si riassumono di seguito i fattori interni ed esterni che definiscono il posizionamento strategico di \emph{The Software}:
+\begin{itemize}
+    \item \textbf{Punti di Forza (Strengths):} Esecuzione locale, architettura \emph{BYO Agent} che azzera i costi marginali di inferenza cloud, mappa grafica \emph{developer-friendly} con preview pre-codice, doppia vista (operativa per sviluppatori/studenti e di sintesi per project manager) e un ipotetico posizionamento di prezzo competitivo (5--15 €/mese) ad alta marginalità.
+    \item \textbf{Punti di Debolezza (Weaknesses):} Notorietà iniziale del brand nulla rispetto ai leader consolidati (Cursor, Copilot), necessità di educare l'utente a un flusso \emph{design-first} rispetto al \emph{vibe coding} immediato, dipendenza dalla qualità dell'agente esterno scelto e rilascio post-MVP della funzione di review grafica delle modifiche.
+    \item \textbf{Opportunità (Opportunities):} Esplosione del debito cognitivo (l'84\% usa l'IA ma il 46\% diffida dell'accuratezza e il 60\% non sente proprio il codice), crescente bisogno dei piccoli team di spiegare e tracciare le scelte architetturali nel tempo, potenziale adozione didattica e validazione economica del problema da parte di piattaforme Enterprise come Catio (20.000 \$/mese) che lasciano scoperta la fascia individuale.
+    \item \textbf{Minacce (Threats):} Possibile integrazione futura di viste architetturali native negli IDE dominanti o nei comuni Big Tech LLM e aumento del rumore competitivo dovuto a plugin leggeri o visualizzatori statici.
+\end{itemize}
+
+Dall'analisi condotta sui competitor si evince pertanto un mercato molto diversificato e fortemente polarizzato: da un lato gli IDE AI-native massimizzano la velocità di scrittura testuale ma alimentano il debito cognitivo; dall'altro, le piattaforme di governance architetturale pre-codice si rivolgono esclusivamente alle grandi organizzazioni con costi e complessità proibitivi. \emph{The Software} si inserisce esattamente in questo spazio scoperto, coniugando la visibilità architetturale di livello Enterprise con la leggerezza, la privacy e l'accessibilità economica di uno strumento locale pensato 
+per singoli sviluppatori e per studnti in fase di apprendimento, ma permettendo anche a project manager di gestire lo stato di avanzamento dei progetti in modo efficace.
