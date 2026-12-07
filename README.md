@@ -29,3 +29,4 @@ make clean ##Per linux
 
 # Domande x la prof
 * Le forze di porter e l'analisi SWOT possono essere esplicitamente scritte nel testo o è preferibile lasciarle come testo libero (cioè senza titolo "forze di porter")
+* Se nel caso di app vuole la spiegazione delle singole feature e se si, vanno nel testo o nell'appendice
