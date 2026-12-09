@@ -86,7 +86,7 @@ Cassa a fine periodo & 5.000 & 3.884 & 20.614 & 86.457 \\
 \end{table}
 
 \subsection{Valore Attuale Netto (VAN)}
-Per valutare la creazione di valore del progetto attualizziamo i flussi di cassa operativi al netto delle imposte effettivamente versate ($FC_t$), partendo dall'uscita di apertura di 1.000 € ($t = 0$) e includendo nel 2030 ($t = 4$) il pagamento del saldo fiscale maturato nel 2029 (20.350 €). Escludiamo i movimenti finanziari con i soci e non attribuiamo alcun valore terminale oltre l'orizzonte di piano: la stima è quindi prudente.
+Per valutare la creazione di valore del progetto attualizziamo i flussi di cassa operativi al netto delle imposte effettivamente versate ($FC_t$), partendo dall'uscita di apertura di 1.000 € ($t = 0$) e includendo nel 2030 ($t = 4$) il pagamento del saldo fiscale maturato nel 2029 (20.350 €). Escludiamo i movimenti finanziari con i soci e non attribuiamo alcun valore terminale oltre l'orizzonte di piano.
 
 \[
 \text{VAN} = \sum_{t=0}^{4} FC_t \cdot d_t,
@@ -94,58 +94,37 @@ Per valutare la creazione di valore del progetto attualizziamo i flussi di cassa
 d_t = \frac{1}{(1 + r)^t}.
 \]
 
-\paragraph{Tasso di attualizzazione}
-Trattandosi di un'iniziativa autofinanziata interamente con liquidità personale dei fondatori, senza ricorso a debito oneroso né a investitori esterni, nello scenario base adottiamo un tasso $r$ pari al \textbf{3\%}, allineato al rendimento medio dei titoli di Stato dell'area euro. Il 3\% misura però il costo opportunità di un impiego \emph{privo di rischio}: per una startup in fase di avvio è prassi usare tassi corretti per il rischio molto più elevati. Per questo, oltre al calcolo di base (Tabella~\ref{tab:calcolo-van}), riportiamo il VAN a tassi crescenti fino al 40\% (Tabella~\ref{tab:discounting}).
+Trattandosi di un'iniziativa autofinanziata interamente con liquidità personale dei fondatori, senza ricorso a debito oneroso né a investitori istituzionali, si può ipotizzare un tasso di attualizzazione $r$ pari al \textbf{3\%}, allineato al rendimento medio dei titoli di Stato dell'area Euro.
 
-\begin{table}[!htbp]
+\begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{@{} l r r r r r @{}}
+\begin{tabularx}{\textwidth}{@{} X r r r @{}}
 \toprule
-\textbf{Periodo} & $t$ & \textbf{Flusso $FC_t$} & \textbf{Fattore $d_t$} & \textbf{Valore attuale} & \textbf{VA cumulato} \\
+\textbf{Periodo ($t$)} & \textbf{Flusso operativo ($FC_t$)} & \textbf{Fattore di sconto $d_t$ (3\%)} & \textbf{Valore attuale (3\%)} \\
 \midrule
-Avvio                     & 0 & $-1.000$  & 1,0000 & $-1.000$  & $-1.000$ \\
-2027                      & 1 & $-1.116$  & 0,9709 & $-1.084$  & $-2.084$ \\
-2028                      & 2 & 16.730    & 0,9426 & 15.769    & 13.685   \\
-2029                      & 3 & 68.844    & 0,9151 & 63.002    & 76.687   \\
-2030 (saldo imposte 2029) & 4 & $-20.350$ & 0,8885 & $-18.081$ & 58.606   \\
+Avvio ($t = 0$) & $-1.000$ & 1,0000 & $-1.000$ \\
+2027 ($t = 1$) & $-1.116$ & 0,9709 & $-1.084$ \\
+2028 ($t = 2$) & 16.730 & 0,9426 & 15.769 \\
+2029 ($t = 3$) & 68.844 & 0,9151 & 63.002 \\
+2030 ($t = 4$, saldo imposte 2029) & $-20.350$ & 0,8885 & $-18.081$ \\
 \midrule
-\textbf{VAN al 3\%} & & & & & \textbf{58.606} \\
+\textbf{Totale (VAN)} & & & \textbf{58.606} \\
 \bottomrule
-\end{tabular}
-\caption{Calcolo del VAN al tasso del 3\% (euro). $FC_{2029}$ = EBITDA 2029 (73.139) meno imposte 2028 versate (4.296).}
+\end{tabularx}
+\caption{Calcolo del Valore Attuale Netto (euro) al tasso di attualizzazione del 3\%.}
 \label{tab:calcolo-van}
 \end{table}
 
-Nello scenario base il VAN al 3\% è pari a \textbf{58.606 €}. Il valore attuale cumulato diventa positivo già nel 2028 ($t = 2$): il recupero attualizzato dell'investimento (\emph{discounted payback}) avviene quindi entro il secondo anno di attività.
+Nello scenario base il VAN al 3\% è pari a \textbf{58.606 €}, confermando che i flussi operativi netti generati nel triennio ripagano ampiamente l'investimento iniziale di costituzione e producono un surplus significativo rispetto a un impiego finanziario privo di rischio.
 
-\begin{table}[!htbp]
-\centering
-\small
-\begin{tabular}{@{} l r r r r r r @{}}
-\toprule
-\textbf{Tasso $r$} & $d_1$ & $d_2$ & $d_3$ & $d_4$ & \textbf{VAN (euro)} & \textbf{Variazione} \\
-\midrule
-3\% (base, privo di rischio) & 0,9709 & 0,9426 & 0,9151 & 0,8885 & 58.606 & -- \\
-10\%                         & 0,9091 & 0,8264 & 0,7513 & 0,6830 & 49.635 & $-15\%$ \\
-20\%                         & 0,8333 & 0,6944 & 0,5787 & 0,4823 & 39.714 & $-32\%$ \\
-30\%                         & 0,7692 & 0,5917 & 0,4552 & 0,3501 & 32.250 & $-45\%$ \\
-40\%                         & 0,7143 & 0,5102 & 0,3644 & 0,2603 & 26.530 & $-55\%$ \\
-\bottomrule
-\end{tabular}
-\caption{Fattori di sconto e VAN dello scenario base al variare del tasso di attualizzazione. La variazione è calcolata rispetto al VAN al 3\%.}
-\label{tab:discounting}
-\end{table}
-
-Anche con un tasso del 40\%, dell’ordine dei rendimenti richiesti a imprese in fase iniziale, il VAN resta ampiamente positivo (26.530 €). Il VAN si annulla solo per tassi prossimi al 390\%: un valore così alto riflette soprattutto l'investimento iniziale molto contenuto (1.000 € di apertura, senza stipendi né attrezzature) e non va letto come rendimento realistico. Il risultato dipende infatti in larga misura dal raggiungimento degli abbonati previsti nel 2029, che l'analisi seguente mette alla prova.
-
-\subsection{Analisi di sensitività}
+\subsection{Analisi di Sensitività}
 Per verificare la tenuta del piano rispetto all'incertezza commerciale, abbiamo variato del $\pm 40\%$ il numero di abbonati medi in ciascun anno, mantenendo invariati il canone ordinario e i costi fissi. Anche nello scenario pessimistico la cassa resta sempre positiva (con un minimo di 2.290 € a fine 2027) e il VAN al 3\% si mantiene ampiamente positivo a \textbf{27.082 €}. Se nel corso del primo anno le conversioni si avvicinassero a tale soglia, rivedremmo il budget pubblicitario prima di incrementarlo nel 2028.
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \small
-\begin{tabularx}{\textwidth}{@{} L r r r @{}}
+\begin{tabularx}{\textwidth}{@{} X r r r @{}}
 \toprule
 \textbf{Indicatore} & \textbf{$-40\%$} & \textbf{Base} & \textbf{$+40\%$} \\
 \midrule

@@ -84,10 +84,49 @@
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{howpublished}{\url{https://codescene.com/pricing}}
-      \field{note}{Consultato nel 2026}
       \field{title}{CodeScene: Behavioral Code Analysis and Code Health}
+      \field{urlday}{3}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
       \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://codescene.com/pricing
+      \endverb
+      \verb{url}
+      \verb https://codescene.com/pricing
+      \endverb
+    \endentry
+    \entry{fortune_2}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=8174ec49dcf1c02630e8866fb4dc19b2}{%
+           family={{Fortune Business Insights}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{fullhash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{bibnamehash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{authorbibnamehash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{authornamehash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \strng{authorfullhash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \field{extraname}{1}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Stima 2026 e previsione 2034 del mercato globale AI Code Tools}
+      \field{title}{AI Code Tools Market Size, Share \& Industry Analysis, 2026--2034}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.fortunebusinessinsights.com/ai-code-tools-market-111725
+      \endverb
+      \verb{url}
+      \verb https://www.fortunebusinessinsights.com/ai-code-tools-market-111725
+      \endverb
     \endentry
     \entry{fortune}{misc}{}
       \name{author}{1}{}{%
@@ -101,6 +140,7 @@
       \strng{authorbibnamehash}{8174ec49dcf1c02630e8866fb4dc19b2}
       \strng{authornamehash}{8174ec49dcf1c02630e8866fb4dc19b2}
       \strng{authorfullhash}{8174ec49dcf1c02630e8866fb4dc19b2}
+      \field{extraname}{2}
       \field{sortinit}{F}
       \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
       \field{labelnamesource}{author}
@@ -117,6 +157,36 @@
       \endverb
       \verb{url}
       \verb https://www.fortunebusinessinsights.com/software-market-111481
+      \endverb
+    \endentry
+    \entry{gitclear_m}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=bd4e53d11f11e06326e3c23a810fb85c}{%
+           family={{GitClear}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{bd4e53d11f11e06326e3c23a810fb85c}
+      \strng{fullhash}{bd4e53d11f11e06326e3c23a810fb85c}
+      \strng{bibnamehash}{bd4e53d11f11e06326e3c23a810fb85c}
+      \strng{authorbibnamehash}{bd4e53d11f11e06326e3c23a810fb85c}
+      \strng{authornamehash}{bd4e53d11f11e06326e3c23a810fb85c}
+      \strng{authorfullhash}{bd4e53d11f11e06326e3c23a810fb85c}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Analisi su 211 milioni di righe di codice relative a duplicazione e refactoring}
+      \field{title}{AI Copilot Code Quality: 2025 Data Suggests 4x Growth in Code Clones}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.gitclear.com/ai_assistant_code_quality_2025_research
+      \endverb
+      \verb{url}
+      \verb https://www.gitclear.com/ai_assistant_code_quality_2025_research
       \endverb
     \endentry
     \entry{gitdiagram}{misc}{}
@@ -160,6 +230,7 @@
       \strng{authorbibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
       \strng{authornamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
       \strng{authorfullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \field{extraname}{1}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{labelnamesource}{author}
@@ -174,6 +245,67 @@
       \endverb
       \verb{url}
       \verb https://github.com/features/copilot/plans
+      \endverb
+    \endentry
+    \entry{Github_m}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=d3b7c913cd04ebfec0e9ec32cb6fd58c}{%
+           family={{GitHub}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{fullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{bibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorbibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authornamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorfullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \field{extraname}{2}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Report annuale Octoverse 2026 su utenti GitHub, volumi di commit e adozione di agenti IA}
+      \field{title}{Octoverse: Commits and Pushes Reach New Highs in 2026 as Developers Build with Agents}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+      \endverb
+      \verb{url}
+      \verb https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+      \endverb
+    \endentry
+    \entry{GMI_m}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=2b878e946a42eadaa83725c54f36efa9}{%
+           family={{Global Market Insights}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{2b878e946a42eadaa83725c54f36efa9}
+      \strng{fullhash}{2b878e946a42eadaa83725c54f36efa9}
+      \strng{bibnamehash}{2b878e946a42eadaa83725c54f36efa9}
+      \strng{authorbibnamehash}{2b878e946a42eadaa83725c54f36efa9}
+      \strng{authornamehash}{2b878e946a42eadaa83725c54f36efa9}
+      \strng{authorfullhash}{2b878e946a42eadaa83725c54f36efa9}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Analisi e previsioni del mercato globale degli strumenti IA per il coding}
+      \field{title}{AI Code Tools Market Size \& Share, Growth Analysis Report}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.gminsights.com/industry-analysis/ai-code-tools-market
+      \endverb
+      \verb{url}
+      \verb https://www.gminsights.com/industry-analysis/ai-code-tools-market
       \endverb
     \endentry
     \entry{invest}{misc}{}
@@ -205,6 +337,99 @@
       \verb https://www.investinitaly.gov.it/en/doing-business/taxation
       \endverb
     \endentry
+    \entry{ISTAT_ATECO}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=e4ee61434b3418f6eebdac3a3134b985}{%
+           family={{ISTAT}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{fullhash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{bibnamehash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{authorbibnamehash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{authornamehash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{authorfullhash}{e4ee61434b3418f6eebdac3a3134b985}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Classificazione delle attività economiche, codici 58.29.00 e 62.10.00}
+      \field{title}{ATECO 2025. Struttura e note esplicative}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.istat.it/wp-content/uploads/2025/10/Ateco-2025.-2.-Struttura-e-note-Ebook.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.istat.it/wp-content/uploads/2025/10/Ateco-2025.-2.-Struttura-e-note-Ebook.pdf
+      \endverb
+    \endentry
+    \entry{ISTAT_m}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=e4ee61434b3418f6eebdac3a3134b985}{%
+           family={{ISTAT}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{fullhash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{bibnamehash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{authorbibnamehash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{authornamehash}{e4ee61434b3418f6eebdac3a3134b985}
+      \strng{authorfullhash}{e4ee61434b3418f6eebdac3a3134b985}
+      \field{extraname}{2}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Comunicato stampa sull'adozione dell'intelligenza artificiale nelle imprese italiane con almeno 10 addetti}
+      \field{title}{Imprese e ICT -- Anno 2025}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2025/
+      \endverb
+      \verb{url}
+      \verb https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2025/
+      \endverb
+    \endentry
+    \entry{metr_m}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=de04f96361e5c8559dfa0aeb3bf5437d}{%
+           family={{METR}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{de04f96361e5c8559dfa0aeb3bf5437d}
+      \strng{fullhash}{de04f96361e5c8559dfa0aeb3bf5437d}
+      \strng{bibnamehash}{de04f96361e5c8559dfa0aeb3bf5437d}
+      \strng{authorbibnamehash}{de04f96361e5c8559dfa0aeb3bf5437d}
+      \strng{authornamehash}{de04f96361e5c8559dfa0aeb3bf5437d}
+      \strng{authorfullhash}{de04f96361e5c8559dfa0aeb3bf5437d}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{2}
+      \field{note}{Aggiornamento dello studio sull'impatto degli strumenti di IA sulla produttività degli sviluppatori}
+      \field{title}{Developer Productivity Uplift Update}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://metr.org/blog/2026-02-24-uplift-update/
+      \endverb
+      \verb{url}
+      \verb https://metr.org/blog/2026-02-24-uplift-update/
+      \endverb
+    \endentry
     \entry{polimi}{misc}{}
       \name{author}{1}{}{%
         {{hash=066160bb9939cf866254e0f92d3b095b}{%
@@ -234,36 +459,6 @@
       \endverb
       \verb{url}
       \verb https://www.osservatori.net/comunicato/tech-company/tech-company-italia/
-      \endverb
-    \endentry
-    \entry{SlashData}{misc}{}
-      \name{author}{1}{}{%
-        {{hash=88547751248189200db5e5c0fc232e17}{%
-           family={{SlashData}},
-           familyi={S\bibinitperiod}}}%
-      }
-      \strng{namehash}{88547751248189200db5e5c0fc232e17}
-      \strng{fullhash}{88547751248189200db5e5c0fc232e17}
-      \strng{bibnamehash}{88547751248189200db5e5c0fc232e17}
-      \strng{authorbibnamehash}{88547751248189200db5e5c0fc232e17}
-      \strng{authornamehash}{88547751248189200db5e5c0fc232e17}
-      \strng{authorfullhash}{88547751248189200db5e5c0fc232e17}
-      \field{sortinit}{S}
-      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{note}{Terzo trimestre 2025. Stima e metodologia delle rilevazioni Developer Nation}
-      \field{title}{Global Developer Population}
-      \field{urlday}{3}
-      \field{urlmonth}{12}
-      \field{urlyear}{2026}
-      \field{year}{2025}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://www.slashdata.co/research/topic/developer-population
-      \endverb
-      \verb{url}
-      \verb https://www.slashdata.co/research/topic/developer-population
       \endverb
     \endentry
     \entry{sparx}{misc}{}
