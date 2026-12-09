@@ -4,6 +4,8 @@ I fondatori contribuiscono allo sviluppo e raccolgono direttamente i riscontri d
 \subsection{Alpha e versione stabile}
 Nel piano di inizio dicembre 2026 risultano completate le prime cinque milestone (Figura~\ref{fig:gantt}). Nell’alpha in uso ai fondatori si possono aprire progetti Godot, navigarne la struttura e disegnare sulla lavagna. Al momento sono supportati anche JavaScript, TypeScript, C e altri linguaggi meno diffusi.
 
+A fine dicembre prevediamo la vista delle modifiche recenti. Nelle prime due settimane di gennaio 2027 la beta coinvolgerà sviluppatori indipendenti e studenti interessati. La terza settimana servirà a correggere i problemi emersi e ad aggiornare la guida. Il rilascio stabile è previsto per fine gennaio 2027.
+
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{img/gent.png}
@@ -11,10 +13,30 @@ Nel piano di inizio dicembre 2026 risultano completate le prime cinque milestone
     \label{fig:gantt}
 \end{figure}
 
-A fine dicembre prevediamo la vista delle modifiche recenti. Nelle prime due settimane di gennaio 2027 la beta coinvolgerà sviluppatori indipendenti e studenti interessati. La terza settimana servirà a correggere i problemi emersi e ad aggiornare la guida. Il rilascio stabile è previsto per fine gennaio 2027.
+\subsection{WBS, derivables e responsabilità}
+Per assicurare la copertura integrale delle attività previste ed evitare sovrapposizioni operative, la \textbf{Work Breakdown Structure (WBS)} è articolata secondo un criterio misto su due livelli gerarchici. Il primo livello individua tre macro-aree — orientate ai processi per le fasi trasversali di governo e rilascio, e alle componenti funzionali per il nucleo tecnico del software — mentre il secondo livello scompone ciascuna area negli otto \emph{work package} (WP) riportati nella Tabella~\ref{tab:raci-progetto}, ognuno associato a specifici \emph{deliverable} tangibili e verificabili (di natura documentale o software):
 
-\subsection{WBS e responsabilità}
-La struttura di scomposizione del lavoro (WBS) distingue otto pacchetti. La Tabella~\ref{tab:obs} associa a ogni ruolo le proprie responsabilità, mentre la matrice RACI (Tabella~\ref{tab:raci-progetto}) specifica chi esegue ciascuna attività e chi risponde del risultato.
+\begin{itemize}
+    \item \textbf{Gestione e Coordinamento:}
+    \begin{itemize}
+        \item \textbf{1. Gestione del progetto:} pianificazione operativa, monitoraggio periodico dell'avanzamento e raccolta strutturata dei riscontri provenienti dai fondatori (\emph{Deliverable:} Piano di progetto e report di avanzamento).
+    \end{itemize}
+    \item \textbf{Sviluppo Funzionale:}
+    \begin{itemize}
+        \item \textbf{2. Lettura automatica dei progetti:} \emph{parsing} delle strutture di progetto e supporto multi-linguaggio (\emph{Deliverable:} Motore di analisi).
+        \item \textbf{3. Apertura e gestione dei progetti:} caricamento e configurazione dell'ambiente di lavoro (\emph{Deliverable:} Modulo gestione progetti).
+        \item \textbf{4. Navigazione del codice:} esplorazione visuale della mappa dei file e delle relative dipendenze (\emph{Deliverable:} Interfaccia di navigazione).
+        \item \textbf{5. Lavagna di disegno:} area grafica per annotazioni e schemi architetturali, a completamento delle funzionalità core (\emph{Deliverable:} Prototipo Alpha).
+        \item \textbf{6. Revisione delle modifiche:} visualizzazione delle variazioni recenti apportate al codice (\emph{Deliverable:} Modulo diff/revisione).
+    \end{itemize}
+    \item \textbf{Validazione e Rilascio:}
+    \begin{itemize}
+        \item \textbf{7. Materiali per l'utente:} redazione della guida operativa e allestimento di un caso d'uso dimostrativo (\emph{Deliverable:} Documentazione utente e progetto demo).
+        \item \textbf{8. Verifica e rilascio:} esecuzione dei beta test, consolidamento del codice e distribuzione finale (\emph{Deliverable:} Versione Stabile v1.0).
+    \end{itemize}
+\end{itemize}
+
+Sul piano organizzativo, l'\textbf{Organizational Breakdown Structure (OBS)} riportata nella Tabella~\ref{tab:obs} formalizza l'assetto del team, in cui le aree \emph{Sviluppo} e \emph{Test} riportano direttamente al \emph{Project Manager}. L'integrazione tra scomposizione del lavoro e struttura organizzativa è sintetizzata nella \textbf{matrice RACI} (Tabella~\ref{tab:raci-progetto}), che assegna a ciascun pacchetto di lavoro un unico responsabile ultimo del risultato (\emph{Accountable}, A) e i relativi esecutori operativi (\emph{Responsible}, R), garantendo chiarezza decisionale lungo l'intero ciclo di sviluppo.
 
 \begin{table}[H]
 \centering
