@@ -96,9 +96,9 @@ alla fine), ha senso oppure sarebbe incoerente?
 ## 6. Posizionamento competitivo: analisi di Porter, SWOT e partner/competitor
 * **Domanda:** Nella sezione sul posizionamento, gli studenti hanno inserito paragrafi dedicati alle Cinque Forze di Porter e all'analisi SWOT. Chiedono se mantenerli così espliciti o renderli più discorsivi, e come inquadrare i fornitori di modelli AI (che sono sia potenziali competitor sia possibili partner).
 * **Risposta & Azioni da intraprendere:**
-  - [ ] **Approccio meno schematico:** Rendere il posizionamento **meno schematico e più fluido**, trasformando l'attuale impostazione troppo didattica, rigida e strutturata a elenchi puntati (simile allo stile AI) in un discorso organico in cui lo strumento analitico resti riconoscibile ma non risulti scolastico.
-  - [ ] **Potere contrattuale (Porter):** Valutare se mantenere o rimuovere l'analisi del potere contrattuale di clienti e fornitori (non fondamentale in questo contesto). Se si decide di mantenerla, **svilupparla facendo sì che impatti su altri punti del report** (ad esempio mostrando come influenzi la politica di prezzo o le scelte strategiche), evitando di lasciarla fine a se stessa.
-  - [ ] **Gestione dei fornitori/competitor AI:** Mantenere la mappatura dell'intero ecosistema di mercato, chiarendo però la distinzione tra chi compete direttamente con la soluzione e chi funge da abilitatore tecnologico o potenziale partner.
+  - [x] **Approccio meno schematico:** Rendere il posizionamento **meno schematico e più fluido**, trasformando l'attuale impostazione troppo didattica, rigida e strutturata a elenchi puntati (simile allo stile AI) in un discorso organico in cui lo strumento analitico resti riconoscibile ma non risulti scolastico.
+  - [x] **Potere contrattuale (Porter):** Valutare se mantenere o rimuovere l'analisi del potere contrattuale di clienti e fornitori (non fondamentale in questo contesto). Se si decide di mantenerla, **svilupparla facendo sì che impatti su altri punti del report** (ad esempio mostrando come influenzi la politica di prezzo o le scelte strategiche), evitando di lasciarla fine a se stessa.
+  - [x] **Gestione dei fornitori/competitor AI:** Mantenere la mappatura dell'intero ecosistema di mercato, chiarendo però la distinzione tra chi compete direttamente con la soluzione e chi funge da abilitatore tecnologico o potenziale partner.
 
 ---
 
