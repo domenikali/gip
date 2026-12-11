@@ -17,12 +17,8 @@ Abbonati medi nell'anno & 45 & 285 & 990 \\
 \caption{Obiettivi del piano. Gli abbonati medi sono la media tra inizio e fine anno.}
 \label{tab:obiettivi-piano}
 \end{table}
-
-Applichiamo il canone ordinario di 10 € al mese, IVA inclusa, e la commissione ipotizzata del 10\% sui ricavi al netto dell’IVA. Con l’aliquota IVA di riferimento del 22\%, dodici mensilità generano 98,36 € di ricavi e 88,52 € di margine dopo le commissioni. Nel modello entrano solo questi abbonamenti. La promozione annuale da 50 € e le future licenze per team restano fuori dalle previsioni attuali in quanto prevediamo un tempo maggiore per integrare partner commerciali di alto livello.
-
-\subsection{Conto economico}
-Moltiplichiamo il ricavo annuo unitario per gli abbonati medi. Le commissioni variano con i ricavi, mentre sito, promozione, commercialista e strumenti seguono il budget previsto per ciascun anno.
-
+La crescita della base utenti gratuita da 3.000 a 30.000 unità segue un'impostazione prudenziale \emph{bottom-up} \cite{kpmg2024startup} coerente con il budget promozionale (esplicitato nella tabella \ref{tab:conto-economico}). Nel primo anno l'obiettivo equivale a circa 250 registrazioni mensili, con un costo di acquisizione misto (\emph{blended}) di 0,67 € per utente gratuito (22,22 € per abbonato pagante), ampiamente sostenibile rispetto al margine unitario e ai tempi di rientro del CAC nel SaaS \emph{self-serve} \cite{firstpagesage2026cac}. Nel biennio successivo l'accelerazione dei volumi ($+9.000$ iscritti netti nel 2028 e $+18.000$ nel 2029, con costo misto a 0,44 €) riflette la sinergia tra investimenti pubblicitari e crescita organica tipica dei modelli \emph{Product-Led Growth} \cite{openview2023plg}. La progressione del tasso di conversione dal 3\% al 5\% si colloca nella fascia mediana dei benchmark \emph{freemium} (media del 3,5\%, intervallo 2,5\%--5\%) \cite{firstpagesage2026freemium, openview2023plg} e risulta conservativa rispetto ai prodotti \emph{AI-native} \cite{poyar2026freemium}.
+Applichiamo infine un canone ordinario di 10 € al mese (IVA al 22\% inclusa) e una commissione del 10\% sull'imponibile: dodici mensilità generano così 98,36 € di ricavi e 88,52 € di margine netto. Il modello considera esclusivamente questi abbonamenti mensili, escludendo la promozione annuale da 50 € e le future licenze per team, che richiederanno tempi più lunghi per l'integrazione di partner commerciali di alto livello.
 \begin{table}[!htbp]
 \centering
 \small
@@ -94,32 +90,33 @@ Per valutare la creazione di valore del progetto attualizziamo i flussi di cassa
 d_t = \frac{1}{(1 + r)^t}.
 \]
 
-Trattandosi di un'iniziativa autofinanziata interamente con liquidità personale dei fondatori, senza ricorso a debito oneroso né a investitori istituzionali, si può ipotizzare un tasso di attualizzazione $r$ pari al \textbf{3\%}, allineato al rendimento medio dei titoli di Stato dell'area Euro.
+Nonostante l'iniziativa sia autofinanziata interamente con liquidità personale dei fondatori, l'adozione di un tasso privo di rischio (es. 3\% sui titoli di Stato) o di un WACC tradizionale non rispecchierebbe l'elevata rischiosità operativa, l'illiquidità e l'incertezza tipiche di un'impresa in fase di avvio. In linea con la prassi valutativa per le startup in fase \emph{Seed/Early stage} \cite{kpmg2024startup}, si adotta pertanto un tasso di attualizzazione $r$ pari al \textbf{50\%}, idoneo a incorporare il rischio specifico del progetto imprenditoriale in assenza di ponderazione probabilistica degli scenari.
 
 \begin{table}[htbp]
 \centering
 \small
 \begin{tabularx}{\textwidth}{@{} X r r r @{}}
 \toprule
-\textbf{Periodo ($t$)} & \textbf{Flusso operativo ($FC_t$)} & \textbf{Fattore di sconto $d_t$ (3\%)} & \textbf{Valore attuale (3\%)} \\
+\textbf{Periodo ($t$)} & \textbf{Flusso operativo ($FC_t$)} & \textbf{Fattore di sconto $d_t$ (50\%)} & \textbf{Valore attuale (50\%)} \\
 \midrule
 Avvio ($t = 0$) & $-1.000$ & 1,0000 & $-1.000$ \\
-2027 ($t = 1$) & $-1.116$ & 0,9709 & $-1.084$ \\
-2028 ($t = 2$) & 16.730 & 0,9426 & 15.769 \\
-2029 ($t = 3$) & 68.844 & 0,9151 & 63.002 \\
-2030 ($t = 4$, saldo imposte 2029) & $-20.350$ & 0,8885 & $-18.081$ \\
+2027 ($t = 1$) & $-1.116$ & 0,6667 & $-744$ \\
+2028 ($t = 2$) & 16.730 & 0,4444 & 7.436 \\
+2029 ($t = 3$) & 68.844 & 0,2963 & 20.398 \\
+2030 ($t = 4$, saldo imposte 2029) & $-20.350$ & 0,1975 & $-4.020$ \\
 \midrule
-\textbf{Totale (VAN)} & & & \textbf{58.606} \\
+\textbf{Totale (VAN)} & & & \textbf{22.070} \\
 \bottomrule
 \end{tabularx}
-\caption{Calcolo del Valore Attuale Netto (euro) al tasso di attualizzazione del 3\%.}
+\caption{Calcolo del Valore Attuale Netto (euro) al tasso di attualizzazione del 50\%.}
 \label{tab:calcolo-van}
 \end{table}
 
-Nello scenario base il VAN al 3\% è pari a \textbf{58.606 €}, confermando che i flussi operativi netti generati nel triennio ripagano ampiamente l'investimento iniziale di costituzione e producono un surplus significativo rispetto a un impiego finanziario privo di rischio.
-
+Nello scenario base il VAN al 50\% risulta pari a \textbf{22.070 €}, confermando che i flussi operativi netti generati nel triennio ripagano ampiamente l'investimento iniziale di costituzione e producono un surplus positivo anche scontando un elevato premio per il rischio imprenditoriale.
 \subsection{Analisi di Sensitività}
-Per verificare la tenuta del piano rispetto all'incertezza commerciale, abbiamo variato del $\pm 40\%$ il numero di abbonati medi in ciascun anno, mantenendo invariati il canone ordinario e i costi fissi. Anche nello scenario pessimistico la cassa resta sempre positiva (con un minimo di 2.290 € a fine 2027) e il VAN al 3\% si mantiene ampiamente positivo a \textbf{27.082 €}. Se nel corso del primo anno le conversioni si avvicinassero a tale soglia, rivedremmo il budget pubblicitario prima di incrementarlo nel 2028.
+Per verificare la tenuta del piano rispetto all'incertezza commerciale tipica del mercato dell'intelligenza artificiale, abbiamo variato del $\pm 40\%$ il numero di abbonati medi in ciascun anno, mantenendo invariati il canone ordinario e i costi fissi. L'ampiezza di tale intervallo riflette sia la dispersione standard adottata nelle valutazioni multi-scenario per le startup \emph{early stage} \cite{kpmg2024startup}, sia l'elevata volatilità dei tassi di acquisizione e mantenimento (\emph{retention}) riscontrata empiricamente nei software AI a basso canone \cite{chartmogul2025ai, bvp2025cloud100}.
+
+Anche nello scenario pessimistico ($-40\%$) la cassa resta sempre positiva (con un minimo di 2.290 € a fine 2027) e la redditività operativa rimane solida. Se nel corso del primo anno le conversioni si avvicinassero a tale soglia, rivedremmo il budget pubblicitario prima di incrementarlo nel 2028.
 
 \begin{table}[htbp]
 \centering
@@ -133,11 +130,11 @@ Ricavi nel 2029 (euro) & 58.426 & 97.377 & 136.328 \\
 Utile netto nel 2029 (euro) & 27.314 & 52.589 & 77.864 \\
 Cassa a fine 2027 (euro) & 2.290 & 3.884 & 5.477 \\
 Primo anno con EBITDA positivo & 2028 & 2028 & 2027 \\
-Valore attuale netto al 3\% (euro) & 27.082 & 58.606 & 90.118 \\
+Valore attuale netto al 50\% (euro) & 9.014 & 22.070 & 35.110 \\
 \bottomrule
 \end{tabularx}
-\caption{Effetto della variazione degli abbonati alle condizioni del piano ordinario.}
+\caption{Effetto della variazione degli abbonati ($\pm 40\%$) alle condizioni del piano ordinario.}
 \label{tab:sensibilita-abbonati}
 \end{table}
 
-Oltre ai volumi di conversione, la diffusione della promozione annuale resta una variabile commerciale determinante: un abbonamento annuale a 50 € lascia circa 36,89 € dopo IVA e commissioni, contro 88,52 € per dodici mensilità ordinarie. Durante il lancio monitoreremo la ripartizione tra le due formule per aggiornare le proiezioni di cassa e il VAN.
+Oltre ai volumi di conversione, la diffusione della promozione annuale resta una variabile commerciale determinante: un abbonamento annuale a 50 € lascia circa 36,89 € dopo IVA e commissioni, contro 88,52 € per dodici mensilità ordinarie. Come evidenziato dai benchmark di settore sul software AI \cite{chartmogul2025ai}, i piani annuali migliorano sensibilmente la \emph{retention} rispetto agli abbonamenti mensili; durante il lancio monitoreremo pertanto la ripartizione tra le due formule per aggiornare le proiezioni di cassa e il VAN.
