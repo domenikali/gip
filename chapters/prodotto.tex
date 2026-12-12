@@ -1,34 +1,7 @@
-\section{Prodotto e Modello di Ricavo}
+\section{Analisi del Prodotto}
 
 \emph{The Software} è un’applicazione locale e proprietaria che trasforma una repository in una mappa architetturale navigabile, permettendo a chi utilizza agenti AI per la programmazione di direzionare e revisionare il progetto da un livello più alto. In questa sezione descriviamo il prototipo, le scelte tecniche alla sua base, le funzioni previste e il modo in cui il prodotto genera ricavi.
 
-{
-\renewcommand{\arraystretch}{1.25}
-\begin{table}[!htbp]
-\centering
-\small
-\begin{tabularx}{\textwidth}{@{} P{3.2cm} L L @{}}
-\toprule
-\textbf{Segmento} & \textbf{Bisogno} & \textbf{Cosa offre \emph{The Software}} \\
-\midrule
-Studenti e sviluppatori junior &
-Capire progetti che non hanno scritto e sentire proprio il codice generato con l’IA. &
-Una mappa da cui si arriva al codice che interessa, e un progetto di esempio che guida i primi passi. \\
-Sviluppatori indipendenti &
-Mantenere ordinato un progetto che cresce rapidamente con l’aiuto degli agenti. &
-Una vista d’insieme che segnala dove la struttura si sta complicando. \\
-Piccoli team e project manager &
-Spiegare una modifica ai colleghi e ritrovarne il contesto nelle settimane successive. &
-Una lavagna condivisa nel progetto, su cui discutere le scelte prima di affidarle all’agente. \\
-\bottomrule
-\end{tabularx}
-\caption{Benefici per segmento di clientela.}
-\label{tab:valore}
-\end{table}
-}
-\subsection{Proposta di valore}
-Gli agenti di IA producono codice più in fretta di quanto una persona riesca a rileggerlo. Quando lo sviluppatore non capisce più come è organizzato il progetto, fatica a dare indicazioni precise all’agente e deve chiedergli correzioni successive, spendendo tempo e token. \emph{The Software} riporta la discussione sulla struttura del progetto: prima di una modifica aiuta a decidere dove intervenire, dopo la modifica aiuta a verificare che cosa è cambiato.
-La tabella \ref{tab:valore} riassume i benefici per segmento di clientela.
 
 \subsection{Il prototipo}
 Nell’alpha in uso ai fondatori l’utente apre un progetto presente sul proprio computer e ottiene subito una mappa dei suoi componenti. 
@@ -38,7 +11,7 @@ La mappa del progetto si aggiorna da sola non appena il codice cambia.
 La tabella \ref{tab:scelte} mostra le scelte tecniche alla base del prototipo e il loro effetto sul modello di business.
 {
 \renewcommand{\arraystretch}{1.25}
-\begin{table}[!htbp]
+\begin{table}[H]
 \centering
 \small
 \begin{tabularx}{\textwidth}{@{} P{3.2cm} L L @{}}
@@ -64,34 +37,6 @@ Il mercato raggiungibile si amplia per gradi, partendo dai linguaggi più richie
 \end{table}
 }
 
-\subsection{Modello di ricavo}
-Adottiamo un modello \emph{freemium}: la versione gratuita è il canale con cui raggiungiamo gli utenti, e una parte di loro passa al piano a pagamento. Il piano finanziario ipotizza una conversione dal 3\% al 5\%.
-
-{
-\renewcommand{\arraystretch}{1.25}
-\begin{table}[!htbp]
-\centering
-\small
-\begin{tabularx}{\textwidth}{@{} P{2.8cm} L L L @{}}
-\toprule
- & \textbf{Gratuito} & \textbf{Individuale} & \textbf{Team (in futuro)} \\
-\midrule
-Prezzo & 0 € & 10 € al mese, IVA inclusa; al lancio 50 € per un anno & Licenza per postazione, da definire \\
-Mappa del progetto & Sì & Sì & Sì \\
-Progetti & Entro limiti di numero e dimensione & Limiti ampliati & Limiti ampliati \\
-Funzioni avanzate & No & Sì, inclusa la revisione delle modifiche & Sì \\
-\bottomrule
-\end{tabularx}
-\caption{L’offerta prevista. Il piano finanziario considera solo il canone mensile individuale.}
-\label{tab:offerta}
-\end{table}
-}
-
-Il canone individuale è pensato per una spesa che lo sviluppatore può sostenere da solo, anche all’interno di un team con un budget ridotto.
-Si ipotizza che il cliente ideale paghi già un proprio agente di IA, che il nostro strumento affianca per renderne più efficace l'utilizzo.
-
-La promozione annuale da 50 € serve ad acquisire i primi abbonati durante il lancio. La licenza per postazione destinata alle aziende resta uno sviluppo successivo.
-La tabella \ref{tab:offerta} riassume l’offerta prevista.
 \subsection{Lancio}
 Useremo il progetto di esempio e la beta di gennaio 2027 per raggiungere i primi utenti e raccogliere riscontri sulle funzioni per cui pagherebbero. I dati raccolti con la beta verranno analizzati per stabilire con precisione quali funzioni riservare al piano a pagamento prima del rilascio stabile.
 

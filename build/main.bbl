@@ -40,6 +40,32 @@
       \field{title}{Report WebSoft, edizione 2025}
       \field{year}{2025}
     \endentry
+    \entry{aida2026}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=3532237c37618069c5bfe5ca89a702c0}{%
+           family={{Bureau van Dijk - Moody's Analytics}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{3532237c37618069c5bfe5ca89a702c0}
+      \strng{fullhash}{3532237c37618069c5bfe5ca89a702c0}
+      \strng{bibnamehash}{3532237c37618069c5bfe5ca89a702c0}
+      \strng{authorbibnamehash}{3532237c37618069c5bfe5ca89a702c0}
+      \strng{authornamehash}{3532237c37618069c5bfe5ca89a702c0}
+      \strng{authorfullhash}{3532237c37618069c5bfe5ca89a702c0}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{12}
+      \field{title}{{AIDA - Analisi Informatizzata delle Aziende Italiane}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://aida.bvdinfo.com/
+      \endverb
+      \verb{url}
+      \verb https://aida.bvdinfo.com/
+      \endverb
+    \endentry
     \entry{catio}{misc}{}
       \name{author}{1}{}{%
         {{hash=4f8fa5ff90a5594f244f02d04c1f9331}{%
@@ -95,6 +121,137 @@
       \endverb
       \verb{url}
       \verb https://codescene.com/pricing
+      \endverb
+    \endentry
+    \entry{bvp2025cloud100}{report}{}
+      \name{author}{6}{}{%
+        {{hash=779a3ddd1378e304d89735e4642e222d}{%
+           family={Deeter},
+           familyi={D\bibinitperiod},
+           given={Byron},
+           giveni={B\bibinitperiod}}}%
+        {{hash=7236237babaf6150b0e9eb68134bb63a}{%
+           family={Robinson},
+           familyi={R\bibinitperiod},
+           given={Elliott},
+           giveni={E\bibinitperiod}}}%
+        {{hash=54b65ab1ebd7e5f9fa5a46b516e3e856}{%
+           family={Dholakia},
+           familyi={D\bibinitperiod},
+           given={Sameer},
+           giveni={S\bibinitperiod}}}%
+        {{hash=2391ef7ccf5d27fa312f922bb274db9d}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Grace},
+           giveni={G\bibinitperiod}}}%
+        {{hash=b8359580f07906f45ff6721399fad8d0}{%
+           family={Ren},
+           familyi={R\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod}}}%
+        {{hash=b14d50348829599b633969d6fcdddf28}{%
+           family={Yuditski},
+           familyi={Y\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Bessemer Venture Partners}%
+      }
+      \strng{namehash}{611d967ccff60d577d718291e1dc0fe9}
+      \strng{fullhash}{186c2df1d7056953945b56e67870cc4a}
+      \strng{bibnamehash}{611d967ccff60d577d718291e1dc0fe9}
+      \strng{authorbibnamehash}{611d967ccff60d577d718291e1dc0fe9}
+      \strng{authornamehash}{611d967ccff60d577d718291e1dc0fe9}
+      \strng{authorfullhash}{186c2df1d7056953945b56e67870cc4a}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{9}
+      \field{title}{The Cloud 100 Benchmarks Report 2025}
+      \field{type}{techreport}
+      \field{urlday}{11}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.bvp.com/atlas/the-cloud-100-benchmarks-report
+      \endverb
+      \verb{url}
+      \verb https://www.bvp.com/atlas/the-cloud-100-benchmarks-report
+      \endverb
+    \endentry
+    \entry{firstpagesage2026cac}{report}{}
+      \name{author}{1}{}{%
+        {{hash=66819878d8ad60bb2c5a90c288f05712}{%
+           family={{First Page Sage}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {First Page Sage}%
+      }
+      \strng{namehash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{fullhash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{bibnamehash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{authorbibnamehash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{authornamehash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{authorfullhash}{66819878d8ad60bb2c5a90c288f05712}
+      \field{extraname}{1}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{SaaS CAC Payback Benchmarks: 2026 Report}
+      \field{type}{techreport}
+      \field{urlday}{11}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://firstpagesage.com/reports/saas-cac-payback-benchmarks/
+      \endverb
+      \verb{url}
+      \verb https://firstpagesage.com/reports/saas-cac-payback-benchmarks/
+      \endverb
+    \endentry
+    \entry{firstpagesage2026freemium}{report}{}
+      \name{author}{1}{}{%
+        {{hash=66819878d8ad60bb2c5a90c288f05712}{%
+           family={{First Page Sage}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {First Page Sage}%
+      }
+      \strng{namehash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{fullhash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{bibnamehash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{authorbibnamehash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{authornamehash}{66819878d8ad60bb2c5a90c288f05712}
+      \strng{authorfullhash}{66819878d8ad60bb2c5a90c288f05712}
+      \field{extraname}{2}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{SaaS Freemium Conversion Rates: 2026 Report}
+      \field{type}{techreport}
+      \field{urlday}{11}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://firstpagesage.com/seo-blog/saas-freemium-conversion-rates/
+      \endverb
+      \verb{url}
+      \verb https://firstpagesage.com/seo-blog/saas-freemium-conversion-rates/
       \endverb
     \endentry
     \entry{fortune_2}{misc}{}
@@ -399,6 +556,38 @@
       \verb https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2025/
       \endverb
     \endentry
+    \entry{kpmg2024startup}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=c3f4871f070fa53742fc571248ba861e}{%
+           family={{KPMG Advisory S.p.A.}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{c3f4871f070fa53742fc571248ba861e}
+      \strng{fullhash}{c3f4871f070fa53742fc571248ba861e}
+      \strng{bibnamehash}{c3f4871f070fa53742fc571248ba861e}
+      \strng{authorbibnamehash}{c3f4871f070fa53742fc571248ba861e}
+      \strng{authornamehash}{c3f4871f070fa53742fc571248ba861e}
+      \strng{authorfullhash}{c3f4871f070fa53742fc571248ba861e}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Presentazione al Webinar AIFI -- Invitalia: La valutazione delle startup}
+      \field{month}{6}
+      \field{note}{Materiale didattico e divulgativo, Giugno 2024}
+      \field{title}{La valutazione delle startup}
+      \field{urlday}{11}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.ventureup.it/wp-content/uploads/2022/05/La-valutazione-delle-startup_20240627.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ventureup.it/wp-content/uploads/2022/05/La-valutazione-delle-startup_20240627.pdf
+      \endverb
+    \endentry
     \entry{metr_m}{misc}{}
       \name{author}{1}{}{%
         {{hash=de04f96361e5c8559dfa0aeb3bf5437d}{%
@@ -430,6 +619,39 @@
       \verb https://metr.org/blog/2026-02-24-uplift-update/
       \endverb
     \endentry
+    \entry{openview2023plg}{report}{}
+      \name{author}{1}{}{%
+        {{hash=418c9f8015daeab004d16560b96322a1}{%
+           family={{OpenView Venture Partners}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {OpenView}%
+      }
+      \strng{namehash}{418c9f8015daeab004d16560b96322a1}
+      \strng{fullhash}{418c9f8015daeab004d16560b96322a1}
+      \strng{bibnamehash}{418c9f8015daeab004d16560b96322a1}
+      \strng{authorbibnamehash}{418c9f8015daeab004d16560b96322a1}
+      \strng{authornamehash}{418c9f8015daeab004d16560b96322a1}
+      \strng{authorfullhash}{418c9f8015daeab004d16560b96322a1}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{2023 SaaS Benchmarks Report}
+      \field{type}{techreport}
+      \field{urlday}{11}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://openviewpartners.com/2023-saas-benchmarks-report/
+      \endverb
+      \verb{url}
+      \verb https://openviewpartners.com/2023-saas-benchmarks-report/
+      \endverb
+    \endentry
     \entry{polimi}{misc}{}
       \name{author}{1}{}{%
         {{hash=066160bb9939cf866254e0f92d3b095b}{%
@@ -459,6 +681,78 @@
       \endverb
       \verb{url}
       \verb https://www.osservatori.net/comunicato/tech-company/tech-company-italia/
+      \endverb
+    \endentry
+    \entry{poyar2026freemium}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=48897ae9823fc741d410fdf23380440b}{%
+           family={Poyar},
+           familyi={P\bibinitperiod},
+           given={Kyle},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{48897ae9823fc741d410fdf23380440b}
+      \strng{fullhash}{48897ae9823fc741d410fdf23380440b}
+      \strng{bibnamehash}{48897ae9823fc741d410fdf23380440b}
+      \strng{authorbibnamehash}{48897ae9823fc741d410fdf23380440b}
+      \strng{authornamehash}{48897ae9823fc741d410fdf23380440b}
+      \strng{authorfullhash}{48897ae9823fc741d410fdf23380440b}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Growth Unhinged (in collaborazione con ChartMogul e ProductLed)}
+      \field{month}{2}
+      \field{title}{The 2026 Free-to-Paid Conversion Report}
+      \field{urlday}{11}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.growthunhinged.com/p/how-to-improve-free-to-paid-conversion
+      \endverb
+      \verb{url}
+      \verb https://www.growthunhinged.com/p/how-to-improve-free-to-paid-conversion
+      \endverb
+    \endentry
+    \entry{chartmogul2025ai}{report}{}
+      \name{author}{2}{}{%
+        {{hash=48897ae9823fc741d410fdf23380440b}{%
+           family={Poyar},
+           familyi={P\bibinitperiod},
+           given={Kyle},
+           giveni={K\bibinitperiod}}}%
+        {{hash=9e808bb514d8f0dfea1e6b5a30720b06}{%
+           family={{ChartMogul}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {ChartMogul}%
+      }
+      \strng{namehash}{a6a73b216bc8d86ae43c6b524d57fb41}
+      \strng{fullhash}{a6a73b216bc8d86ae43c6b524d57fb41}
+      \strng{bibnamehash}{a6a73b216bc8d86ae43c6b524d57fb41}
+      \strng{authorbibnamehash}{a6a73b216bc8d86ae43c6b524d57fb41}
+      \strng{authornamehash}{a6a73b216bc8d86ae43c6b524d57fb41}
+      \strng{authorfullhash}{a6a73b216bc8d86ae43c6b524d57fb41}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{12}
+      \field{title}{The SaaS Retention Report: The AI Churn Wave}
+      \field{type}{techreport}
+      \field{urlday}{11}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/
+      \endverb
+      \verb{url}
+      \verb https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/
       \endverb
     \endentry
     \entry{sparx}{misc}{}
