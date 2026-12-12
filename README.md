@@ -65,7 +65,9 @@ make clean ##Per linux
 * **Risposta & Azioni da intraprendere:**
   È necessario aumentare le **citazioni di dati oggettivi** a supporto del piano finanziario per validare le previsioni ed evitare numeri scollegati dalla realtà.
   - [X] **Fonti statistiche e settoriali:** Trovare un dato (anche indiretto, come indagini **ISTAT** o report di settore) che funga da "gancio" per giustificare perché si parte proprio da 3.000.
-  - [ ] **Confronto con altre aziende:** Utilizzare il database **AIDA** (già citato per l'analisi competitiva) per consultare i conti economici e i bilanci di aziende simili o di piccole dimensioni, così da ricavare parametri reali di riferimento su ricavi e volumi.
+  - [X] **Confronto con altre aziende:** Utilizzare il database **AIDA** (già citato per l'analisi competitiva) per consultare i conti economici e i bilanci di aziende simili o di piccole dimensioni, così da ricavare parametri reali di riferimento su ricavi e volumi.
+ 
+_In teoria finito, in pratica bisogna vedere se ha senso questo secondo punto_
 
 ---
 
@@ -75,7 +77,7 @@ make clean ##Per linux
 * **Risposta & Azioni da intraprendere:**
   Per una nuova realtà imprenditoriale, l'orizzonte di **3 anni è adeguato**. Tuttavia, va rivisto e giustificato con attenzione il **punto di partenza di 3.000** sotto il profilo della **fattibilità**:
   - [X] **Sostenibilità operativa ed economica:** Non inserire il dato arbitrariamente solo per dare un "boost" iniziale ai ricavi; verificare che l'azienda sia operativamente ed economicamente sostenibile attorno a quella cifra, evitando che i costi portino a una bancarotta immediata sulla carta.
-  - [ ] **Giustificazione voci di partenza:** Esplicitare e motivare chiaramente anche le voci di partenza della parte economica/finanziaria (come capitale sociale e finanziamenti).
+  - [X] **Giustificazione voci di partenza:** Esplicitare e motivare chiaramente anche le voci di partenza della parte economica/finanziaria (come capitale sociale e finanziamenti).
 
 ---
 
