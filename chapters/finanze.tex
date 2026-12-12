@@ -1,6 +1,8 @@
 \section{Piano Finanziario} \label{sec:finance}
 \subsection{Capitale iniziale}
-Ognuno dei sei fondatori versa 1.000 €. Prevediamo 3.000 € di capitale sociale e 3.000 € di finanziamento soci infruttifero, da rimborsare nel 2029. Dedichiamo 1.000 € all’apertura della società. I restanti 5.000 € alimentano la cassa iniziale per l’attività e gli imprevisti. Nel triennio utilizziamo i nostri computer e lavoriamo senza stipendio. In questo modo avviamo il progetto senza investitori esterni mantenendo il 100\% delle quote.
+%Ognuno dei sei fondatori versa 1.000 €. Prevediamo 3.000 € di capitale sociale e 3.000 € di finanziamento soci infruttifero, da rimborsare nel 2029. Dedichiamo 1.000 € all’apertura della società. I restanti 5.000 € alimentano la cassa iniziale per l’attività e gli imprevisti. Nel triennio utilizziamo i nostri computer e lavoriamo senza stipendio. In questo modo avviamo il progetto senza investitori esterni mantenendo il 100\% delle quote.
+
+Ognuno dei sei fondatori versa 1.000 €, per un totale di 6.000 € suddivisi in 3.000 € di capitale sociale e 3.000 € di finanziamento soci infruttifero. Il capitale sociale di 3.000 € è dimensionato sulle perdite iniziali: come mostra l'analisi di sensitività (Sezione~\ref{sec:sensitivita}), nello scenario peggiore la perdita del 2027 è di circa 2.900 €, quindi 3.000 € bastano a mantenere positivo il patrimonio netto. I restanti 3.000 € sono un finanziamento soci senza interessi e non capitale, perché il capitale resta vincolato nella società mentre il prestito può essere restituito: lo rimborsiamo nel 2029, quando la cassa a fine 2028 è di 20.614 €. Dopo i 1.000 € di apertura restano 5.000 € in cassa, che nel caso peggiore scendono a 2.290 € a fine 2027. Nel triennio usiamo il nostro hardware per la produzione e lavoriamo senza stipendio, mantenendo il 100\% delle quote.
 
 \begin{table}[!htbp]
 \centering
@@ -19,6 +21,8 @@ Abbonati medi nell'anno & 45 & 285 & 990 \\
 \end{table}
 La crescita della base utenti gratuita da 3.000 a 30.000 unità segue un'impostazione prudenziale \emph{bottom-up} \cite{kpmg2024startup} coerente con il budget promozionale (esplicitato nella tabella \ref{tab:conto-economico}). Nel primo anno l'obiettivo equivale a circa 250 registrazioni mensili, con un costo di acquisizione misto (\emph{blended}) di 0,67 € per utente gratuito (22,22 € per abbonato pagante), ampiamente sostenibile rispetto al margine unitario e ai tempi di rientro del CAC nel SaaS \emph{self-serve} \cite{firstpagesage2026cac}. Nel biennio successivo l'accelerazione dei volumi ($+9.000$ iscritti netti nel 2028 e $+18.000$ nel 2029, con costo misto a 0,44 €) riflette la sinergia tra investimenti pubblicitari e crescita organica tipica dei modelli \emph{Product-Led Growth} \cite{openview2023plg}. La progressione del tasso di conversione dal 3\% al 5\% si colloca nella fascia mediana dei benchmark \emph{freemium} (media del 3,5\%, intervallo 2,5\%--5\%) \cite{firstpagesage2026freemium, openview2023plg} e risulta conservativa rispetto ai prodotti \emph{AI-native} \cite{poyar2026freemium}.
 Applichiamo infine un canone ordinario di 10 € al mese (IVA al 22\% inclusa) e una commissione del 10\% sull'imponibile: dodici mensilità generano così 98,36 € di ricavi e 88,52 € di margine netto. Il modello considera esclusivamente questi abbonamenti mensili, escludendo la promozione annuale da 50 € e le future licenze per team, che richiederanno tempi più lunghi per l'integrazione di partner commerciali di alto livello.
+
+Per verificare la coerenza dell'ordine di grandezza dei ricavi stimati, abbiamo condotto un'analisi comparativa tramite banca dati AIDA~\cite{aida2026} su un campione di sei società italiane con codice ATECO 58.29.00, costituite tra il 2022 e il 2023, con struttura organizzativa simile alla nostra e con modello di business orientato a prodotti digitali scalabili. Nel campione i ricavi delle vendite registrano una mediana che passa da circa 20.300 € nel primo esercizio a 53.800 € nel secondo e 85.600 € nel terzo: pur trattandosi di realtà con listini eterogenei e non direttamente comparabili sul numero di utenti, questi dati confermano che i nostri obiettivi di fatturato (da 4.426 € a 97.377 € nel triennio) sono compatibili come ordine di grandezza di una micro-impresa software in fase di avvio. 
 \begin{table}[!htbp]
 \centering
 \small
@@ -114,9 +118,10 @@ Avvio ($t = 0$) & $-1.000$ & 1,0000 & $-1.000$ \\
 
 Nello scenario base il VAN al 50\% risulta pari a \textbf{22.070 €}, confermando che i flussi operativi netti generati nel triennio ripagano ampiamente l'investimento iniziale di costituzione e producono un surplus positivo anche scontando un elevato premio per il rischio imprenditoriale.
 \subsection{Analisi di Sensitività}
+\label{sec:sensitivita}
 Per verificare la tenuta del piano rispetto all'incertezza commerciale tipica del mercato dell'intelligenza artificiale, abbiamo variato del $\pm 40\%$ il numero di abbonati medi in ciascun anno, mantenendo invariati il canone ordinario e i costi fissi. L'ampiezza di tale intervallo riflette sia la dispersione standard adottata nelle valutazioni multi-scenario per le startup \emph{early stage} \cite{kpmg2024startup}, sia l'elevata volatilità dei tassi di acquisizione e mantenimento (\emph{retention}) riscontrata empiricamente nei software AI a basso canone \cite{chartmogul2025ai, bvp2025cloud100}.
 
-Anche nello scenario pessimistico ($-40\%$) la cassa resta sempre positiva (con un minimo di 2.290 € a fine 2027) e la redditività operativa rimane solida. Se nel corso del primo anno le conversioni si avvicinassero a tale soglia, rivedremmo il budget pubblicitario prima di incrementarlo nel 2028.
+Anche nello scenario pessimistico ($-40\%$) la cassa resta sempre positiva (con un minimo di 2.290 € a fine 2027) e l'EBITDA torna positivo già nel 2028. Nel 2027 la perdita è di circa 2.900 €, ma il patrimonio netto a fine anno resta positivo (circa 90 €) grazie ai 3.000 € di capitale sociale. Se nel corso del primo anno le conversioni si avvicinassero a tale soglia, rivedremmo il budget pubblicitario prima di incrementarlo nel 2028.
 
 \begin{table}[htbp]
 \centering
