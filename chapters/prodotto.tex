@@ -1,4 +1,4 @@
-\section{Analisi del Prodotto}
+\section{Il Prodotto}
 
 \emph{The Software} è un'applicazione che rappresenta un progetto software con una mappa architetturale navigabile,
 permettendo a chi utilizza agenti AI per la programmazione di direzionare e revisionare il progetto da un livello più alto.
@@ -22,8 +22,11 @@ di restituire all'uomo il controllo del progetto che sta realizzando. Piuttosto 
 era abituati a lavorare coi vecchi IDE, ora si necessita invece di capire come tutto questo codice si lega assieme
 e mantenere coerente la forma architetturale dell'intero programma, cosa difficilmente gestibile con un IDE tradizionale.
 
+Il fatto che si possa utilizzare un qualsiasi agente affiancato al programma amplia gli orizzonti del progetto se si parla di AI locale.
+\emph{The Software} infatti riesce a lavorare completamente offline, ed è perfettamente in linea col desiderio comune di
+riprendersi la sovranità del proprio codice. La Figura~\ref{fig:architettura-prodotto} riassume l'architettura logica e il flusso operativo del prodotto.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \begin{tikzpicture}[
     node distance=1.1cm and 1.4cm,
@@ -148,16 +151,3 @@ Qualsiasi progetto supportato è navigabile col programma. Il mercato raggiungib
 \label{tab:scelte}
 \end{table}
 
-\subsection{Lancio}
-Useremo il progetto di esempio e la beta di gennaio 2027 per raggiungere i primi utenti
-e raccogliere riscontri sulle funzioni per cui pagherebbero.
-I dati raccolti con la beta verranno analizzati per stabilire con precisione quali funzioni riservare al piano a pagamento prima del rilascio stabile.
-
-\subsection{Evoluzione prevista}
-La prossima funzione è la revisione delle modifiche recenti, prevista per fine dicembre 2026.
-Raccoglierà sulla mappa le parti del progetto toccate dall'ultima modifica, così chi esegue
-la revisione individua a colpo d'occhio dove è intervenuto l'agente.
-
-Il fatto che si possa utilizzare un qualsiasi agente affiancato al programma amplia gli orizzonti del progetto se si parla di AI locale.
-\emph{The Software} infatti riesce a lavorare completamente offline, ed è perfettamente in linea col desiderio comune di
-riprendersi la sovranità del proprio codice. La Figura~\ref{fig:architettura-prodotto} riassume l'architettura logica e il flusso operativo del prodotto.
