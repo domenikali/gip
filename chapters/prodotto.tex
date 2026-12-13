@@ -1,44 +1,163 @@
 \section{Analisi del Prodotto}
 
-\emph{The Software} è un’applicazione locale e proprietaria che trasforma una repository in una mappa architetturale navigabile, permettendo a chi utilizza agenti AI per la programmazione di direzionare e revisionare il progetto da un livello più alto. In questa sezione descriviamo il prototipo, le scelte tecniche alla sua base, le funzioni previste e il modo in cui il prodotto genera ricavi.
-
+\emph{The Software} è un'applicazione che rappresenta un progetto software con una mappa architetturale navigabile,
+permettendo a chi utilizza agenti AI per la programmazione di direzionare e revisionare il progetto da un livello più alto.
+In questa sezione descriviamo il prototipo, le scelte tecniche alla sua base e le funzioni previste.
 
 \subsection{Il prototipo}
-Nell’alpha in uso ai fondatori l’utente apre un progetto presente sul proprio computer e ottiene subito una mappa dei suoi componenti. 
-La mappa permette di esplorare il progetto dal generale (moduli) al particolare (singoli file e funzioni), mentre la lavagna consente di analizzare componenti specifici lasciando completa libertà all'utente. 
-Ad esempio, prima di spostare una funzione, uno sviluppatore può indicare il modulo che dovrà contenerla e discutere con l'agente o il team quali collegamenti dovranno cambiare. 
-La mappa del progetto si aggiorna da sola non appena il codice cambia.
-La tabella \ref{tab:scelte} mostra le scelte tecniche alla base del prototipo e il loro effetto sul modello di business.
-{
-\renewcommand{\arraystretch}{1.25}
+La realizzazione di un prototipo ha dato modo di verificare se i principi studiati
+per risolvere i problemi considerati sono efficaci.
+I problemi più rilevanti su cui si è lavorato sono:
+
+\begin{itemize}
+    \item \textbf{\emph{Ownership gap}:} l'agente produce codice che non vedi, e la conoscenza che il programmatore ha del proprio codice svanisce
+    continuando a lavorare con l'AI.
+    \item \textbf{Overhead cognitivo:} l'AI genera codice così velocemente che è difficile stare al passo con tutte le modifiche apportate,
+    e risulta complicato compiere scelte architetturali senza un'adeguata conoscenza.
+\end{itemize}
+
+\emph{The Software} è una nuova tipologia di IDE (\emph{Integrated Development Environment}) che cerca di cambiare l'approccio che si ha per il coding.
+Mentre tutti i tool AI analizzati tendono a potenziare il lato AI del processo, in pochi si preoccupano
+di restituire all'uomo il controllo del progetto che sta realizzando. Piuttosto che concentrarsi su singoli file, come si
+era abituati a lavorare coi vecchi IDE, ora si necessita invece di capire come tutto questo codice si lega assieme
+e mantenere coerente la forma architetturale dell'intero programma, cosa difficilmente gestibile con un IDE tradizionale.
+
+La Tabella~\ref{tab:scelte} mostra le principali scelte e feature effettuate durante lo sviluppo del prototipo.
+
 \begin{table}[H]
 \centering
 \small
+\renewcommand{\arraystretch}{1.25}
 \begin{tabularx}{\textwidth}{@{} P{3.2cm} L L @{}}
 \toprule
-\textbf{Scelta} & \textbf{Vantaggio per l’utente} & \textbf{Effetto sul modello di business} \\
+\textbf{Feature} & \textbf{Implementazione} & \textbf{Effetto} \\
 \midrule
-Analisi sul computer dell’utente &
-Il codice non esce dalla macchina: anche chi lavora su progetti riservati può provare il prodotto. &
-Nessun costo di server per l’analisi. Le spese crescono poco con il numero di utenti. \\
-Nessuna modifica al codice &
-Lo sviluppatore continua a usare il proprio editor e il proprio agente. &
-Il prodotto affianca strumenti come Cursor e GitHub Copilot invece di competere con loro. \\
-Agente scelto dall’utente &
-Si integra con l’agente che lo sviluppatore usa già, cloud o locale. &
-I costi dei modelli di IA restano a carico del fornitore dell’utente e non dipendiamo da un singolo fornitore. \\
-Supporto ai linguaggi modulare &
-Oggi sono supportati Godot, JavaScript, TypeScript e C; altri linguaggi si aggiungono nel tempo. &
-Il mercato raggiungibile si amplia per gradi, partendo dai linguaggi più richiesti nella beta. \\
+Mappa di navigazione &
+Grafico che permette di esplorare l'interezza del proprio codice in viste modulari e di analizzare le interconnessioni tra i vari componenti. &
+Il programmatore ha una panoramica del codice, e il contesto fornito è ridimensionato al solo necessario per lavorare assieme all'agente. \\
+\addlinespace
+Interfaccia Umano-AI &
+Le funzionalità esposte all'utente dal programma sono le stesse esposte all'agente tramite un'apposita \emph{skill}. &
+L'agente riesce a vedere ciò che hai realizzato nel programma (es.\ disegni), rimuovendo qualsiasi ambiguità nell'utilizzo del software. \\
+\addlinespace
+Disegna &
+Lavagna dove poter disegnare liberamente con i componenti del progetto. &
+Il programmatore può disegnare schemi e abbozzare modifiche che anche l'agente potrà visualizzare. \\
+\addlinespace
+Proposte &
+L'agente AI può creare disegni abbozzando proposte di modifica da effettuare nel progetto. &
+Si riesce a visualizzare in maniera grafica e strutturata una modifica che verrà effettuata, riducendo anche il costo di revisione. \\
+\addlinespace
+Supporto linguaggi &
+Oggi sono supportati progetti Godot, JavaScript, TypeScript e C; altri linguaggi si aggiungeranno nel tempo. &
+Qualsiasi progetto supportato è navigabile col programma. Il mercato raggiungibile si amplia per gradi, partendo dai linguaggi più richiesti nella beta. \\
 \bottomrule
 \end{tabularx}
-\caption{Scelte tecniche e loro effetti.}
+\caption{Feature e i loro effetti.}
 \label{tab:scelte}
 \end{table}
-}
 
 \subsection{Lancio}
-Useremo il progetto di esempio e la beta di gennaio 2027 per raggiungere i primi utenti e raccogliere riscontri sulle funzioni per cui pagherebbero. I dati raccolti con la beta verranno analizzati per stabilire con precisione quali funzioni riservare al piano a pagamento prima del rilascio stabile.
+Useremo il progetto di esempio e la beta di gennaio 2027 per raggiungere i primi utenti
+e raccogliere riscontri sulle funzioni per cui pagherebbero.
+I dati raccolti con la beta verranno analizzati per stabilire con precisione quali funzioni riservare al piano a pagamento prima del rilascio stabile.
 
 \subsection{Evoluzione prevista}
-La prossima funzione è la revisione delle modifiche recenti, prevista per fine dicembre 2026. Raccoglierà sulla mappa le parti del progetto toccate dall’ultima modifica, così chi esegue la revisione individua a colpo d’occhio dove è intervenuto l’agente. In seguito \emph{The Software} potrà fornire all’agente il contesto architetturale della mappa. L’obiettivo è ridurre le richieste di correzione dovute a una scelta architetturale fraintesa dall’agente. Con un modello locale anche l’elaborazione dei prompt resta sulla macchina. Se l’utente collega un agente cloud, il contesto che gli affida viene elaborato dal relativo fornitore.
+La prossima funzione è la revisione delle modifiche recenti, prevista per fine dicembre 2026.
+Raccoglierà sulla mappa le parti del progetto toccate dall'ultima modifica, così chi esegue
+la revisione individua a colpo d'occhio dove è intervenuto l'agente.
+
+Il fatto che si possa utilizzare un qualsiasi agente affiancato al programma amplia gli orizzonti del progetto se si parla di AI locale.
+\emph{The Software} infatti riesce a lavorare completamente offline, ed è perfettamente in linea col desiderio comune di
+riprendersi la sovranità del proprio codice. La Figura~\ref{fig:architettura-prodotto} riassume l'architettura logica e il flusso operativo del prodotto.
+
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    node distance=1.1cm and 1.4cm,
+    font=\footnotesize,
+    box/.style={
+        rectangle,
+        rounded corners=4pt,
+        draw=blue!70!black,
+        fill=blue!6,
+        thick,
+        text width=3.1cm,
+        minimum height=1.25cm,
+        align=center,
+        inner sep=5pt
+    },
+    corebox/.style={
+        rectangle,
+        rounded corners=4pt,
+        draw=blue!80!black,
+        fill=blue!14,
+        very thick,
+        text width=3.4cm,
+        minimum height=1.35cm,
+        align=center,
+        inner sep=5pt
+    },
+    extbox/.style={
+        rectangle,
+        rounded corners=4pt,
+        draw=orange!80!black,
+        fill=orange!10,
+        thick,
+        dashed,
+        text width=3.2cm,
+        minimum height=1.35cm,
+        align=center,
+        inner sep=5pt
+    },
+    arrow/.style={
+        -{Stealth[length=2.5mm]},
+        thick,
+        draw=gray!75!black
+    },
+    lbl/.style={
+        font=\scriptsize\itshape,
+        fill=white,
+        inner sep=2pt,
+        align=center
+    }
+]
+
+% Nodi dell'ambiente locale
+\node[box] (repo) {\textbf{Repository Locale}\\{\scriptsize File sorgente sul PC\\(esecuzione offline)}};
+
+\node[box, right=1.8cm of repo] (parser) {\textbf{Motore di Analisi}\\{\scriptsize Parsing modulare AST\\(Godot, JS/TS, C, ...)}};
+
+\node[corebox, below=1.4cm of parser] (app) {\textbf{The Software (UI)}\\{\scriptsize 1. Mappa gerarchica\\2. Lavagna architetturale\\3. Revisione modifiche}};
+
+\node[box, left=1.8cm of app] (dev) {\textbf{Sviluppatore / PM}\\{\scriptsize Pianifica prima,\\verifica dopo}};
+
+% Nodo esterno (BYO Agent)
+\node[extbox, right=1.8cm of app] (agent) {\textbf{BYO Agent (Esterno)}\\{\scriptsize Cursor, Copilot, Claude\\o modello locale}};
+
+% Frecce del flusso
+\draw[arrow] (repo) -- node[lbl, above] {Lettura locale} (parser);
+\draw[arrow] (parser) -- node[lbl, right] {Grafo dipendenze} (app);
+\draw[arrow, <->] (dev) -- node[lbl, above] {Naviga e\\disegna} (app);
+\draw[arrow, <->] (app) -- node[lbl, above] {Contesto /\\Diff modificati} (agent);
+\draw[arrow] (agent.north) |- ([yshift=-0.2cm]repo.east) node[lbl, pos=0.25, right] {Modifica codice};
+
+% Riquadro ambiente locale
+\begin{scope}[on background layer]
+    \node[
+        draw=blue!45,
+        fill=blue!2,
+        rounded corners=6pt,
+        dashed,
+        inner sep=10pt,
+        fit=(repo) (parser) (app) (dev),
+        label={[font=\scriptsize\bfseries, text=blue!70!black, anchor=north west]north west:Ambiente Locale dell'Utente (Privacy e zero costi cloud)}
+    ] (localenv) {};
+\end{scope}
+
+\end{tikzpicture}
+\caption{Architettura logica e flusso operativo di \emph{The Software} con integrazione \emph{BYO Agent}.}
+\label{fig:architettura-prodotto}
+\end{figure}
