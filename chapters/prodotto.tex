@@ -12,7 +12,7 @@ I problemi più rilevanti su cui si è lavorato sono:
 \begin{itemize}
     \item \textbf{\emph{Ownership gap}:} l'agente produce codice che non vedi, e la conoscenza che il programmatore ha del proprio codice svanisce
     continuando a lavorare con l'AI.
-    \item \textbf{Overhead cognitivo:} l'AI genera codice così velocemente che è difficile stare al passo con tutte le modifiche apportate,
+    \item \textbf{\emph{Overhead cognitivo}:} l'AI genera codice così velocemente che è difficile stare al passo con tutte le modifiche apportate,
     e risulta complicato compiere scelte architetturali senza un'adeguata conoscenza.
 \end{itemize}
 
@@ -21,56 +21,6 @@ Mentre tutti i tool AI analizzati tendono a potenziare il lato AI del processo, 
 di restituire all'uomo il controllo del progetto che sta realizzando. Piuttosto che concentrarsi su singoli file, come si
 era abituati a lavorare coi vecchi IDE, ora si necessita invece di capire come tutto questo codice si lega assieme
 e mantenere coerente la forma architetturale dell'intero programma, cosa difficilmente gestibile con un IDE tradizionale.
-
-La Tabella~\ref{tab:scelte} mostra le principali scelte e feature effettuate durante lo sviluppo del prototipo.
-
-\begin{table}[H]
-\centering
-\small
-\renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\textwidth}{@{} P{3.2cm} L L @{}}
-\toprule
-\textbf{Feature} & \textbf{Implementazione} & \textbf{Effetto} \\
-\midrule
-Mappa di navigazione &
-Grafico che permette di esplorare l'interezza del proprio codice in viste modulari e di analizzare le interconnessioni tra i vari componenti. &
-Il programmatore ha una panoramica del codice, e il contesto fornito è ridimensionato al solo necessario per lavorare assieme all'agente. \\
-\addlinespace
-Interfaccia Umano-AI &
-Le funzionalità esposte all'utente dal programma sono le stesse esposte all'agente tramite un'apposita \emph{skill}. &
-L'agente riesce a vedere ciò che hai realizzato nel programma (es.\ disegni), rimuovendo qualsiasi ambiguità nell'utilizzo del software. \\
-\addlinespace
-Disegna &
-Lavagna dove poter disegnare liberamente con i componenti del progetto. &
-Il programmatore può disegnare schemi e abbozzare modifiche che anche l'agente potrà visualizzare. \\
-\addlinespace
-Proposte &
-L'agente AI può creare disegni abbozzando proposte di modifica da effettuare nel progetto. &
-Rende possibile visualizzare in maniera grafica e strutturata una modifica che verrà effettuata, riducendo anche il costo di revisione. \\
-\addlinespace
-Supporto linguaggi &
-Oggi sono supportati progetti Godot, JavaScript, TypeScript e C; altri linguaggi si aggiungeranno nel tempo. &
-Qualsiasi progetto supportato è navigabile col programma. Il mercato raggiungibile si amplia per gradi, partendo dai linguaggi più richiesti nella beta. \\
-\bottomrule
-\end{tabularx}
-\caption{Feature e i loro effetti.}
-\label{tab:scelte}
-\end{table}
-
-\subsection{Lancio}
-Useremo il progetto di esempio e la beta di gennaio 2027 per raggiungere i primi utenti
-e raccogliere riscontri sulle funzioni per cui pagherebbero.
-I dati raccolti con la beta verranno analizzati per stabilire con precisione quali funzioni riservare al piano a pagamento prima del rilascio stabile.
-
-\subsection{Evoluzione prevista}
-La prossima funzione è la revisione delle modifiche recenti, prevista per fine dicembre 2026.
-Raccoglierà sulla mappa le parti del progetto toccate dall'ultima modifica, così chi esegue
-la revisione individua a colpo d'occhio dove è intervenuto l'agente.
-
-Il fatto che si possa utilizzare un qualsiasi agente affiancato al programma amplia gli orizzonti del progetto se si parla di AI locale.
-\emph{The Software} infatti riesce a lavorare completamente offline, ed è perfettamente in linea col desiderio comune di
-riprendersi la sovranità del proprio codice. La Figura~\ref{fig:architettura-prodotto} riassume l'architettura logica e il flusso operativo del prodotto.
-
 
 
 \begin{figure}[htbp]
@@ -126,16 +76,16 @@ riprendersi la sovranità del proprio codice. La Figura~\ref{fig:architettura-pr
 ]
 
 % Nodi dell'ambiente locale
-\node[box] (repo) {\textbf{Repository Locale}\\{\scriptsize File sorgente sul PC\\(esecuzione offline)}};
+\node[box] (repo) {\textbf{Progetto}\\{\scriptsize locale su pc}};
 
 \node[box, right=1.8cm of repo] (parser) {\textbf{Motore di Analisi}\\{\scriptsize Parsing modulare AST\\(Godot, JS/TS, C, ...)}};
 
-\node[corebox, below=1.4cm of parser] (app) {\textbf{The Software (UI)}\\{\scriptsize 1. Mappa gerarchica\\2. Lavagna architetturale\\3. Revisione modifiche}};
+\node[corebox, below=1.4cm of parser] (app) {\textbf{The Software}};
 
-\node[box, left=1.8cm of app] (dev) {\textbf{Sviluppatore / PM}\\{\scriptsize Pianifica prima,\\verifica dopo}};
+\node[box, left=1.8cm of app] (dev) {\textbf{Utente}\\{\scriptsize Pianifica prima,\\verifica dopo}};
 
 % Nodo esterno (BYO Agent)
-\node[extbox, right=1.8cm of app] (agent) {\textbf{BYO Agent (Esterno)}\\{\scriptsize Cursor, Copilot, Claude\\o modello locale}};
+\node[extbox, right=1.8cm of app] (agent) {\textbf{Agente AI}\\{\scriptsize Cursor, Copilot, Claude\\o modello locale}};
 
 % Frecce del flusso
 \draw[arrow] (repo) -- node[lbl, above] {Lettura locale} (parser);
@@ -152,8 +102,7 @@ riprendersi la sovranità del proprio codice. La Figura~\ref{fig:architettura-pr
         rounded corners=6pt,
         dashed,
         inner sep=10pt,
-        fit=(repo) (parser) (app) (dev),
-        label={[font=\scriptsize\bfseries, text=blue!70!black, anchor=north west]north west:Ambiente Locale dell'Utente (Privacy e zero costi cloud)}
+        fit=(repo) (parser) (app) (dev)
     ] (localenv) {};
 \end{scope}
 
@@ -161,3 +110,54 @@ riprendersi la sovranità del proprio codice. La Figura~\ref{fig:architettura-pr
 \caption{Architettura logica e flusso operativo di \emph{The Software} con integrazione \emph{BYO Agent}.}
 \label{fig:architettura-prodotto}
 \end{figure}
+
+
+
+La Tabella~\ref{tab:scelte} mostra le principali scelte e feature effettuate durante lo sviluppo del prototipo.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{} P{3.2cm} L L @{}}
+\toprule
+\textbf{Feature} & \textbf{Implementazione} & \textbf{Effetto} \\
+\midrule
+Mappa di navigazione &
+Grafico che permette di esplorare l'interezza del proprio codice in viste modulari e di analizzare le interconnessioni tra i vari componenti. &
+Il programmatore ha una panoramica del codice, e il contesto fornito è ridimensionato al solo necessario per lavorare assieme all'agente. \\
+\addlinespace
+Interfaccia Umano-AI &
+Le funzionalità esposte all'utente dal programma sono le stesse esposte all'agente tramite un'apposita \emph{skill}. &
+L'agente riesce a vedere ciò che hai realizzato nel programma (es.\ disegni), rimuovendo qualsiasi ambiguità nell'utilizzo del software. \\
+\addlinespace
+Disegna &
+Lavagna dove poter disegnare liberamente con i componenti del progetto. &
+Il programmatore può disegnare schemi e abbozzare modifiche che anche l'agente potrà visualizzare. \\
+\addlinespace
+Proposte &
+L'agente AI può creare disegni abbozzando proposte di modifica da effettuare nel progetto. &
+Rende possibile visualizzare in maniera grafica e strutturata una modifica che verrà effettuata, riducendo anche il costo di revisione. \\
+\addlinespace
+Supporto linguaggi &
+Oggi sono supportati progetti Godot, JavaScript, TypeScript e C; altri linguaggi si aggiungeranno nel tempo. &
+Qualsiasi progetto supportato è navigabile col programma. Il mercato raggiungibile si amplia per gradi, partendo dai linguaggi più richiesti nella beta. \\
+\bottomrule
+\end{tabularx}
+\caption{Feature e i loro effetti.}
+\label{tab:scelte}
+\end{table}
+
+\subsection{Lancio}
+Useremo il progetto di esempio e la beta di gennaio 2027 per raggiungere i primi utenti
+e raccogliere riscontri sulle funzioni per cui pagherebbero.
+I dati raccolti con la beta verranno analizzati per stabilire con precisione quali funzioni riservare al piano a pagamento prima del rilascio stabile.
+
+\subsection{Evoluzione prevista}
+La prossima funzione è la revisione delle modifiche recenti, prevista per fine dicembre 2026.
+Raccoglierà sulla mappa le parti del progetto toccate dall'ultima modifica, così chi esegue
+la revisione individua a colpo d'occhio dove è intervenuto l'agente.
+
+Il fatto che si possa utilizzare un qualsiasi agente affiancato al programma amplia gli orizzonti del progetto se si parla di AI locale.
+\emph{The Software} infatti riesce a lavorare completamente offline, ed è perfettamente in linea col desiderio comune di
+riprendersi la sovranità del proprio codice. La Figura~\ref{fig:architettura-prodotto} riassume l'architettura logica e il flusso operativo del prodotto.
